@@ -93,11 +93,19 @@ nav a:hover{color:var(--red)!important}
 
 /* Contact */
 .contact{background:var(--red);color:#fff;padding:130px 0;position:relative;overflow:hidden}
-.contact .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:60px;align-items:end;position:relative;z-index:1}
+.contact .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center;position:relative;z-index:1}
 .contact h2{font-size:clamp(3rem,8vw,6.8rem);line-height:1}
 .contact p{font-size:1.2rem;opacity:.92;margin-bottom:26px}
 .contact .pill-btn{display:inline-block;color:#fff;text-decoration:none}
 .contact .pill-btn:hover{background:#fff;color:var(--red)}
+.details{display:grid;grid-template-columns:80px 1fr;gap:10px 18px;margin:0 0 28px;font-size:1.08rem}
+.details dt{opacity:.75;padding-top:5px}
+.details a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.45)}
+.details a:hover{border-color:#fff}
+.socials{display:flex;flex-wrap:wrap;gap:10px}
+.socials .pill-btn{padding:10px 18px}
+footer .social{color:#bdb4b1;text-decoration:none;margin-left:18px}
+footer .social:hover{color:#fff}
 .contact::before{content:"";position:absolute;right:-6%;top:50%;width:460px;height:370px;transform:translateY(-50%);background:url("Everitt%20Geometric%20Emblem%20Logo.png") -480px -260px/1402px auto no-repeat;opacity:.08;mix-blend-mode:lighten}
 
 footer{background:var(--ink);color:#bdb4b1;padding:40px 0}
@@ -231,7 +239,16 @@ footer .brand{color:#fff}
   <h2 class="serif">Let&rsquo;s trade.</h2>
   <div>
    <p>Tell us what you are looking to source, and we will get back to you.</p>
-   <!-- Add your email and phone number here, e.g. <a class="pill-btn caps" href="mailto:you@everitt.in">Email us</a> -->
+   <dl class="details">
+    <dt class="caps">Email</dt><dd><a href="mailto:sales@everitttrading.in">sales@everitttrading.in</a></dd>
+    <dt class="caps">Phone</dt><dd><a href="tel:+919986734348">+91 99867 34348</a></dd>
+    <dt class="caps">Office</dt><dd>F 704 Salarpuria Sattva Melody, Mysore Road, Nayandahalli, Bengaluru 560026, India</dd>
+   </dl>
+   <div class="socials">
+    <a class="pill-btn caps" href="https://wa.me/919986734348" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="pill-btn caps" href="https://www.facebook.com/everitttrading" target="_blank" rel="noopener">Facebook</a>
+    <a class="pill-btn caps" href="https://www.instagram.com/everitttrading" target="_blank" rel="noopener">Instagram</a>
+   </div>
   </div>
  </div>
 </section>
@@ -239,7 +256,7 @@ footer .brand{color:#fff}
 <footer>
  <div class="wrap">
   <a class="brand" href="#"><i class="badge" role="img" aria-label="Everitt emblem"></i><span>Everitt</span></a>
-  <p class="caps">&copy; 2026 Everitt &middot; everitt.in &middot; Photos: Unsplash</p>
+  <p class="caps">&copy; 2026 Everitt Trading LLP &middot; Photos: Unsplash<a class="social" href="https://www.facebook.com/everitttrading" target="_blank" rel="noopener">Facebook</a><a class="social" href="https://www.instagram.com/everitttrading" target="_blank" rel="noopener">Instagram</a></p>
  </div>
 </footer>
 
