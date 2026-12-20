@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Highland Coorg | 100% Arabica Instant Coffee | Everitt</title>
+<meta name="description" content="Highland Coorg: 100% Arabica freeze-dried instant coffee from the hills of Coorg, Southern India, made without chicory. Available through Everitt Trading LLP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Source+Serif+4:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--red:#ce0303;--deep:#9e0202;--ink:#161212;--grey:#a39b98;--muted:#5c5250;--line:#e9e3e0;--bean:#3a2517;--crema:#c9a36a;--paper:#f4ecdc;--cream:#faf6ee}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Source Serif 4",Georgia,serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+.serif{font-family:"Young Serif",Georgia,serif;font-weight:400}
+.caps{font-family:Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;font-weight:500}
+.wrap{max-width:1180px;margin:auto;padding:0 40px}
+
+/* Header (same as home page) */
+header{position:fixed;top:0;left:0;right:0;z-index:20;transition:background .4s,box-shadow .4s}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;transition:height .4s}
+header.scrolled{background:rgba(255,255,255,.97);box-shadow:0 1px 0 var(--line)}
+header.scrolled .wrap{height:66px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+header.scrolled .brand{color:var(--ink)}
+.badge{position:relative;width:42px;height:42px;border-radius:9px;background:var(--red);flex:none}
+.badge::after{content:"";position:absolute;left:6px;top:8px;width:30px;height:26px;background:url("Everitt%20Geometric%20Emblem%20Logo.png") -30.6px -15.6px/91.4px auto no-repeat;mix-blend-mode:lighten}
+.brand span{font-family:"Young Serif",Georgia,serif;font-size:1.55rem}
+nav{display:flex;align-items:center;gap:30px}
+nav a{color:#fff;text-decoration:none;transition:color .3s}
+header.scrolled nav a{color:var(--ink)}
+nav a:hover{color:var(--red)!important}
+.pill-btn{border:1px solid currentColor;border-radius:999px;padding:11px 22px}
+
+/* Hero */
+.hero{position:relative;height:100vh;min-height:560px;overflow:hidden;color:#fff}
+.hero-bg{position:absolute;inset:-6% 0 0 0;background:url("https://images.unsplash.com/photo-1710612198146-77512950a4b7?w=2000&q=80&auto=format&fit=crop") center/cover;transform:scale(1.08);animation:drift 18s ease-out forwards}
+@keyframes drift{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.1) 35%,rgba(0,0,0,.15) 55%,rgba(0,0,0,.6) 100%)}
+.hero-inner{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:44px}
+.hero h1{font-size:clamp(3.4rem,10vw,9rem);line-height:.95;letter-spacing:-.02em;margin-bottom:34px}
+.hero-foot{display:flex;justify-content:space-between;align-items:flex-end}
+.hero-foot p{line-height:2}
+.scroll{display:flex;align-items:flex-end;gap:14px}
+.scroll i{display:block;width:1px;height:60px;background:rgba(255,255,255,.7);position:relative;overflow:hidden}
+.scroll i::after{content:"";position:absolute;left:0;top:-60px;width:1px;height:60px;background:#fff;animation:drop 2.2s infinite}
+@keyframes drop{to{top:60px}}
+
+/* Statement */
+.statement{padding:150px 0 110px}
+.big{font-size:clamp(2.8rem,7.6vw,6.6rem);line-height:1.04;letter-spacing:-.02em}
+.big span{display:block}
+.big .l2{padding-left:10%}
+.big .l3{padding-left:3%;color:var(--red)}
+.big .l4{padding-left:20%}
+
+/* Pack */
+.pack-sec{background:var(--cream);padding:130px 0;overflow:hidden}
+.pack-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.stage{height:640px;display:flex;flex-direction:column;align-items:center;justify-content:center;perspective:1400px;user-select:none;-webkit-user-select:none}
+.scene{width:320px;height:500px;position:relative;cursor:grab;touch-action:pan-y}
+.scene:active{cursor:grabbing}
+.box{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(-8deg) rotateY(-28deg)}
+.face{position:absolute;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.front,.back{width:320px;height:500px;left:0;top:0;background:var(--paper);overflow:hidden;box-shadow:inset 0 0 40px rgba(90,60,30,.18)}
+.front{transform:translateZ(60px)}
+.back{transform:rotateY(180deg) translateZ(60px)}
+.side{width:120px;height:500px;left:100px;top:0;background:linear-gradient(90deg,#2e1c11,#4a3020 50%,#2e1c11);color:#e9d8b6;display:flex;align-items:center;justify-content:center}
+.side.r{transform:rotateY(90deg) translateZ(160px)}
+.side.l{transform:rotateY(-90deg) translateZ(160px)}
+.side span{writing-mode:vertical-rl;transform:rotate(180deg);font-family:"Young Serif",Georgia,serif;font-size:1.25rem;letter-spacing:.08em;white-space:nowrap}
+.side small{display:block;font-family:Inter,Arial,sans-serif;font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;opacity:.75;margin-top:14px}
+.top,.bottom{width:320px;height:120px;left:0;top:190px;background:#3a2517}
+.top{transform:rotateX(90deg) translateZ(250px);background:radial-gradient(circle at 50% 50%,#5a3a26,#2e1c11)}
+.bottom{transform:rotateX(-90deg) translateZ(250px)}
+.cap{position:absolute;left:0;right:0;top:0;height:22px;background:var(--bean)}
+.cap.b{top:auto;bottom:0;height:16px}
+.lbl{position:absolute;background-image:url("1797790539406_Highland%20Coorg%20Instant%20Coffee.png");background-repeat:no-repeat;mix-blend-mode:multiply}
+.front .lbl{left:12px;top:34px;width:296px;height:445px;background-size:744.1px auto;background-position:-66.9px -26.6px}
+.back .lbl{left:12px;top:44px;width:296px;height:404px;background-size:760.3px auto;background-position:-393.7px -78.2px}
+.shadow{width:300px;height:40px;margin-top:34px;background:radial-gradient(ellipse at center,rgba(58,37,23,.35),rgba(58,37,23,0) 70%)}
+.turn{display:flex;gap:10px;margin-top:22px}
+.turn button{background:none;border:1px solid var(--ink);color:var(--ink);border-radius:999px;padding:10px 18px;cursor:pointer;font-family:Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:.66rem}
+.turn button:hover{background:var(--ink);color:#fff}
+.hint{color:var(--muted);margin-top:14px}
+.eyebrow{color:var(--muted);margin-bottom:18px}
+.pack-copy h2{font-size:clamp(2.4rem,4.6vw,3.8rem);line-height:1.05;margin-bottom:18px}
+.pack-copy .lead{font-size:1.15rem;color:var(--muted);margin-bottom:30px;max-width:480px}
+.specs{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #e2d6c2;margin-bottom:32px}
+.specs div{padding:16px 0;border-bottom:1px solid #e2d6c2}
+.specs div:nth-child(odd){padding-right:20px}
+.specs dt{color:#9a7b4f;margin-bottom:2px}
+.specs dd{font-family:"Young Serif",Georgia,serif;font-size:1.2rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;border-radius:999px;padding:14px 26px;font-family:Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:.7rem;border:1px solid var(--red)}
+.btn:hover{background:var(--deep);border-color:var(--deep)}
+.btn.ghost{background:none;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+
+/* Chapters */
+.chapters{padding:140px 0 60px}
+.section-title{font-size:clamp(2.2rem,4.6vw,3.8rem);line-height:1.1;letter-spacing:-.01em;max-width:860px}
+.section-title em{font-style:normal;color:var(--grey)}
+.ch{display:grid;grid-template-columns:1.15fr 1fr;gap:80px;align-items:center;padding:90px 0;border-bottom:1px solid var(--line)}
+.ch:last-child{border-bottom:0}
+.ch.flip .pic{order:2}
+.pic{border-radius:18px;overflow:hidden;aspect-ratio:4/3}
+.pic img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.ch:hover .pic img{transform:scale(1.05)}
+.num{color:var(--red);margin-bottom:16px}
+.ch h3{font-size:clamp(1.9rem,3.2vw,2.7rem);line-height:1.1;margin-bottom:18px}
+.ch p{color:var(--muted);font-size:1.1rem;max-width:460px}
+
+/* Wide */
+.wide{border-radius:22px;overflow:hidden;height:min(70vh,620px);position:relative}
+.wide img{width:100%;height:115%;object-fit:cover;will-change:transform}
+.wide .over{position:absolute;left:40px;bottom:36px;color:#fff;font-size:clamp(1.6rem,3.4vw,2.8rem);line-height:1.15;max-width:640px;text-shadow:0 2px 24px rgba(0,0,0,.4)}
+
+/* Reveal */
+.partner{padding:160px 0}
+.partner h2{font-size:clamp(2.4rem,5.6vw,4.8rem);line-height:1.12;letter-spacing:-.015em;max-width:980px}
+.partner h2 .w{color:#d9d2cf;transition:color .35s}
+.partner h2 .w.on{color:var(--ink)}
+.partner h2 .w.on.r{color:var(--red)}
+
+/* Contact & footer (same as home page) */
+.contact{background:var(--red);color:#fff;padding:130px 0;position:relative;overflow:hidden}
+.contact .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center;position:relative;z-index:1}
+.contact h2{font-size:clamp(3rem,8vw,6.8rem);line-height:1}
+.contact p{font-size:1.2rem;opacity:.92;margin-bottom:26px}
+.contact .pill-btn{display:inline-block;color:#fff;text-decoration:none}
+.contact .pill-btn:hover{background:#fff;color:var(--red)}
+.details{display:grid;grid-template-columns:80px 1fr;gap:10px 18px;margin:0 0 28px;font-size:1.08rem}
+.details dt{opacity:.75;padding-top:5px}
+.details a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.45)}
+.socials{display:flex;flex-wrap:wrap;gap:10px}
+.socials .pill-btn{padding:10px 18px}
+.contact::before{content:"";position:absolute;right:-6%;top:50%;width:460px;height:370px;transform:translateY(-50%);background:url("Everitt%20Geometric%20Emblem%20Logo.png") -480px -260px/1402px auto no-repeat;opacity:.08;mix-blend-mode:lighten}
+footer{background:var(--ink);color:#bdb4b1;padding:40px 0}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .brand{color:#fff}
+footer .social{color:#bdb4b1;text-decoration:none;margin-left:18px}
+footer .social:hover{color:#fff}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s ease,transform 1s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+ .wrap{padding:0 22px}
+ nav a:not(.pill-btn){display:none}
+ .pack-grid,.ch,.contact .wrap{grid-template-columns:1fr;gap:36px}
+ .ch.flip .pic{order:0}
+ .big .l2,.big .l3,.big .l4{padding-left:0}
+ .statement{padding:110px 0 70px}
+ .chapters,.partner{padding:100px 0 40px}
+ .ch{padding:60px 0}
+ .stage{height:auto;padding:10px 0}
+ .scene{transform:scale(.7);margin:-75px 0 -60px}
+ .shadow{margin-top:0}
+ .wide .over{left:22px;bottom:22px}
+ .contact::before{display:none}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+ <div class="wrap">
+  <a class="brand" href="index.html"><i class="badge" role="img" aria-label="Everitt emblem"></i><span>Everitt</span></a>
+  <nav class="caps">
+   <a href="index.html#products">Products</a>
+   <a href="#pack">The pack</a>
+   <a href="#story">The story</a>
+   <a class="pill-btn" href="#contact">Enquire</a>
+  </nav>
+ </div>
+</header>
+
+<section class="hero">
+ <div class="hero-bg" role="img" aria-label="An estate house among tall trees in Coorg"></div>
+ <div class="hero-inner">
+  <div class="wrap">
+   <p class="caps" style="margin-bottom:18px">Everitt &middot; Coffee</p>
+   <h1 class="serif">Highland<br>Coorg</h1>
+   <div class="hero-foot">
+    <p class="caps">100% Arabica<br>Freeze-dried instant<br>From Coorg, Southern India</p>
+    <div class="scroll caps">Scroll <i></i></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="statement">
+ <div class="wrap">
+  <h2 class="big serif reveal">
+   <span>Grown in the shade</span>
+   <span class="l2">of the Coorg hills,</span>
+   <span class="l3">crafted</span>
+   <span class="l4">for a pure cup.</span>
+  </h2>
+ </div>
+</section>
+
+<section id="pack" class="pack-sec">
+ <div class="wrap pack-grid">
+  <div class="stage reveal">
+   <div class="scene" id="scene" aria-label="Highland Coorg coffee pack. Drag to turn it.">
+    <div class="box" id="box">
+     <div class="face front"><div class="cap"></div><div class="lbl" role="img" aria-label="Front label: Highland Coorg, 100% Arabica Instant"></div><div class="cap b"></div></div>
+     <div class="face back"><div class="cap"></div><div class="lbl" role="img" aria-label="Back label: medium roast, freeze-dried, made in India"></div><div class="cap b"></div></div>
+     <div class="face side r"><span>Highland Coorg<small>100% Pure Arabica</small></span></div>
+     <div class="face side l"><span>Coorg &middot; India<small>everitt.in</small></span></div>
+     <div class="face top"></div>
+     <div class="face bottom"></div>
+    </div>
+   </div>
+   <div class="shadow"></div>
+   <div class="turn"><button type="button" data-y="-28">Front</button><button type="button" data-y="152">Back</button><button type="button" id="spin">Spin</button></div>
+   <p class="caps hint">Drag the pack to turn it</p>
+  </div>
+
+  <div class="pack-copy reveal">
+   <p class="caps eyebrow">The pack</p>
+   <h2 class="serif">Highland Coorg Instant Coffee</h2>
+   <p class="lead">Pure instant coffee made from 100% Arabica beans grown in the plantations of Coorg, Southern India. Freeze-dried and made without any chicory, for a smooth, well-balanced cup every time.</p>
+   <dl class="specs">
+    <div><dt class="caps">Bean</dt><dd>100% Arabica</dd></div>
+    <div><dt class="caps">Type</dt><dd>Instant coffee</dd></div>
+    <div><dt class="caps">Processing</dt><dd>Freeze-dried</dd></div>
+    <div><dt class="caps">Roast</dt><dd>Medium</dd></div>
+    <div><dt class="caps">Chicory</dt><dd>None</dd></div>
+    <div><dt class="caps">Origin</dt><dd>Coorg, India</dd></div>
+   </dl>
+   <div class="cta">
+    <a class="btn" href="mailto:sales@everitt.in?subject=Highland%20Coorg%20Instant%20Coffee%20enquiry">Enquire about orders</a>
+    <a class="btn ghost" href="#story">Read the story</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="story" class="chapters">
+ <div class="wrap">
+  <p class="caps eyebrow reveal">The story</p>
+  <h2 class="section-title serif reveal">From a hillside in Coorg <em>to your cup, anywhere in the world.</em></h2>
+
+  <div class="ch reveal">
+   <div class="pic"><img src="https://images.unsplash.com/photo-1710612198146-77512950a4b7?w=1400&q=80&auto=format&fit=crop" alt="A home among tall shade trees in the Coorg hills" loading="lazy"></div>
+   <div>
+    <p class="caps num">01 &mdash; The hills</p>
+    <h3 class="serif">Where the coffee grows</h3>
+    <p>Coorg, also called Kodagu, sits high in the Western Ghats of Karnataka. Its misty hills, monsoon rains and tall native shade trees make it one of India&rsquo;s best-known coffee regions.</p>
+   </div>
+  </div>
+
+  <div class="ch flip reveal">
+   <div class="pic"><img src="https://images.unsplash.com/photo-1792165428206-a15067a8c8ed?w=1400&q=80&auto=format&fit=crop" alt="Ripening red and green coffee cherries on a branch" loading="lazy"></div>
+   <div>
+    <p class="caps num">02 &mdash; The bean</p>
+    <h3 class="serif">100% Arabica</h3>
+    <p>Highland Coorg uses only Arabica beans from Coorg plantations. Arabica is prized for its gentle sweetness and rich aroma, and it is the only bean in every jar.</p>
+   </div>
+  </div>
+
+  <div class="ch reveal">
+   <div class="pic"><img src="https://images.unsplash.com/photo-1710612079273-0a555390fef1?w=1400&q=80&auto=format&fit=crop" alt="Roasted coffee beans" loading="lazy"></div>
+   <div>
+    <p class="caps num">03 &mdash; The craft</p>
+    <h3 class="serif">Medium roast, freeze-dried</h3>
+    <p>The beans are given a medium roast, brewed, then freeze-dried, a gentle process that locks in aroma and flavour. No chicory is added, so the cup is pure coffee.</p>
+   </div>
+  </div>
+
+  <div class="ch flip reveal">
+   <div class="pic"><img src="https://images.unsplash.com/photo-1691775755067-a9807ac8939c?w=1400&q=80&auto=format&fit=crop" alt="A steaming cup of coffee on coffee beans" loading="lazy"></div>
+   <div>
+    <p class="caps num">04 &mdash; The cup</p>
+    <h3 class="serif">Smooth, every time</h3>
+    <p>Just add hot water. A smooth, well-balanced cup for coffee lovers who value purity and taste, in moments, wherever they are.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="wide reveal"><img id="para" src="https://images.unsplash.com/photo-1734120114016-e5bd6b88239b?w=2000&q=80&auto=format&fit=crop" alt="A coffee estate house in Coorg among trees"><p class="over serif">From the hills of Coorg, through Everitt, to buyers around the world.</p></div>
+ </div>
+</section>
+
+<section class="partner">
+ <div class="wrap">
+  <p class="caps eyebrow">Highland Coorg</p>
+  <h2 class="serif" id="words">Pure Arabica. No chicory. Just Coorg in every cup.</h2>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="wrap">
+  <h2 class="serif">Let&rsquo;s trade.</h2>
+  <div>
+   <p>Interested in Highland Coorg for your market? Tell us what you need and we will get back to you.</p>
+   <dl class="details">
+    <dt class="caps">Email</dt><dd><a href="mailto:sales@everitt.in?subject=Highland%20Coorg%20Instant%20Coffee%20enquiry">sales@everitt.in</a></dd>
+    <dt class="caps">Phone</dt><dd><a href="tel:+919986734348">+91 99867 34348</a></dd>
+   </dl>
+   <div class="socials">
+    <a class="pill-btn caps" href="https://wa.me/919986734348" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="pill-btn caps" href="index.html#products">All products</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <a class="brand" href="index.html"><i class="badge" role="img" aria-label="Everitt emblem"></i><span>Everitt</span></a>
+  <p class="caps">&copy; 2026 Everitt Trading LLP &middot; Photos: Unsplash<a class="social" href="https://www.facebook.com/everitttrading" target="_blank" rel="noopener">Facebook</a><a class="social" href="https://www.instagram.com/everitttrading" target="_blank" rel="noopener">Instagram</a></p>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var header=document.getElementById('top');
+ function onScroll(){header.classList.toggle('scrolled',window.scrollY>window.innerHeight*0.6);}
+ window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.12});
+ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+ // 3D pack: drag to turn, buttons to face front/back, gentle idle spin
+ var box=document.getElementById('box'),scene=document.getElementById('scene');
+ var ry=-28,rx=-8,target=null,dragging=false,lastX=0,lastY=0,spinning=true,idle=0;
+ function apply(){box.style.transform='rotateX('+rx+'deg) rotateY('+ry+'deg)';}
+ function loop(){
+  if(!dragging){
+   if(target!==null){var d=target-ry;ry+=d*0.12;if(Math.abs(d)<0.3){ry=target;target=null;}}
+   else if(spinning){idle++;if(idle>90)ry+=0.25;}
+  }
+  apply();requestAnimationFrame(loop);
+ }
+ function down(e){dragging=true;target=null;idle=0;var p=e.touches?e.touches[0]:e;lastX=p.clientX;lastY=p.clientY;}
+ function move(e){if(!dragging)return;var p=e.touches?e.touches[0]:e;ry+=(p.clientX-lastX)*0.5;rx=Math.max(-25,Math.min(15,rx-(p.clientY-lastY)*0.2));lastX=p.clientX;lastY=p.clientY;}
+ function up(){dragging=false;idle=0;}
+ scene.addEventListener('mousedown',down);window.addEventListener('mousemove',move);window.addEventListener('mouseup',up);
+ scene.addEventListener('touchstart',down,{passive:true});window.addEventListener('touchmove',move,{passive:true});window.addEventListener('touchend',up);
+ document.querySelectorAll('.turn button[data-y]').forEach(function(b){b.addEventListener('click',function(){
+  spinning=false;var t=parseFloat(b.getAttribute('data-y'));var k=Math.round((ry-t)/360);target=t+k*360;rx=-8;});});
+ document.getElementById('spin').addEventListener('click',function(){spinning=true;idle=999;target=null;});
+ loop();
+
+ // word reveal + parallax
+ var h=document.getElementById('words');
+ var red=['Pure','Arabica.','Coorg'];
+ h.innerHTML=h.textContent.split(' ').map(function(w){return '<span class="w'+(red.indexOf(w)>-1?' r':'')+'">'+w+'</span>';}).join(' ');
+ var ws=h.querySelectorAll('.w'),para=document.getElementById('para');
+ function tick(){
+  var r=h.getBoundingClientRect(),vh=window.innerHeight;
+  var p=Math.min(1,Math.max(0,(vh*0.85-r.top)/(vh*0.5)));
+  var n=Math.round(p*ws.length);
+  ws.forEach(function(w,i){w.classList.toggle('on',i<n);});
+  var pr=para.parentNode.getBoundingClientRect();
+  var q=(pr.top+pr.height/2-vh/2)/vh;
+  para.style.transform='translateY('+(-7+q*7)+'%)';
+ }
+ window.addEventListener('scroll',function(){requestAnimationFrame(tick);},{passive:true});tick();
+})();
+</script>
+</body>
+</html>
