@@ -84,6 +84,14 @@ nav a:hover{color:var(--red)!important}
 .line h3{font-size:clamp(1.9rem,3.2vw,2.7rem);line-height:1.1;margin-bottom:18px}
 .line p{color:var(--muted);font-size:1.1rem;margin-bottom:26px;max-width:440px}
 
+.tag.link{color:var(--red);border-color:var(--red);text-decoration:none}
+.tag.link:hover{background:var(--red);color:#fff}
+.feature{display:flex;align-items:center;gap:16px;margin:0 0 24px;padding:12px 18px 12px 12px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);max-width:440px;transition:border-color .3s,box-shadow .3s}
+.feature:hover{border-color:var(--red);box-shadow:0 8px 24px rgba(158,2,2,.1)}
+.feature i{width:44px;height:66px;flex:none;border-radius:4px;background:#f4ecdc url("1797790539406_Highland%20Coorg%20Instant%20Coffee.png") -9.9px -4px/110.6px auto no-repeat;mix-blend-mode:multiply}
+.feature b{display:block;font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:1.1rem;line-height:1.3}
+.feature span{font-family:Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:.64rem;color:var(--red)}
+
 /* Reveal statement */
 .partner{padding:160px 0}
 .partner h2{font-size:clamp(2.4rem,5.6vw,4.8rem);line-height:1.12;letter-spacing:-.015em;max-width:980px}
@@ -170,7 +178,7 @@ footer .brand{color:#fff}
   <p class="lead">Everitt is an export trading business that sources carefully selected products in India and supplies them to buyers in international markets, across food and beverages, precious metals and jewellery, and textiles.</p>
   <div>
    <h3 class="serif">What we trade</h3>
-   <div class="row"><span class="caps">Food &amp; drink</span><div class="tags"><span class="tag">Tea</span><span class="tag">Coffee</span><span class="tag">Cocoa</span><span class="tag">Confectionery</span><span class="tag">Bakery</span><span class="tag">Beverages</span></div></div>
+   <div class="row"><span class="caps">Food &amp; drink</span><div class="tags"><span class="tag">Tea</span><a class="tag link" href="coffee.html">Coffee &rarr;</a><span class="tag">Cocoa</span><span class="tag">Confectionery</span><span class="tag">Bakery</span><span class="tag">Beverages</span></div></div>
    <div class="row"><span class="caps">Precious</span><div class="tags"><span class="tag">Gold</span><span class="tag">Silver</span><span class="tag">Jewellery</span></div></div>
    <div class="row"><span class="caps">Textiles</span><div class="tags"><span class="tag">Fabrics</span><span class="tag">Clothing</span><span class="tag">Linen</span></div></div>
   </div>
@@ -191,7 +199,8 @@ footer .brand{color:#fff}
     <p class="caps num">01 &mdash; Plantation produce</p>
     <h3 class="serif">Tea, Coffee &amp; Cocoa</h3>
     <p>Teas, coffees and cocoa for wholesale and export.</p>
-    <div class="tags"><span class="tag">Tea</span><span class="tag">Coffee</span><span class="tag">Cocoa</span></div>
+    <a class="feature" href="coffee.html"><i role="img" aria-label="Highland Coorg pack"></i><div><span>Featured coffee</span><b>Highland Coorg Instant Coffee</b><span>Read the story &rarr;</span></div></a>
+    <div class="tags"><span class="tag">Tea</span><a class="tag link" href="coffee.html">Coffee &rarr;</a><span class="tag">Cocoa</span></div>
    </div>
   </div>
 
