@@ -34,7 +34,8 @@ h2{font-size:2.4rem;color:var(--red);margin-bottom:12px;text-align:center}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
 .card{background:#fff;border:1px solid #eee3e0;overflow:hidden;transition:transform .3s,box-shadow .3s}
 .card:hover{transform:translateY(-6px);box-shadow:0 12px 28px rgba(158,2,2,.15)}
-.card .img{height:160px;display:flex;align-items:center;justify-content:center;font-size:3.5rem;background:var(--red)}
+.card .img{display:block;width:100%;height:220px;object-fit:cover;border-bottom:4px solid var(--red);transition:transform .6s}
+.card:hover .img{transform:scale(1.05)}
 .card .body{padding:22px}
 .card h3{color:var(--ink);font-size:1.3rem;margin-bottom:8px}
 .card p{color:var(--muted)}
@@ -79,10 +80,10 @@ footer{background:var(--ink);color:#cfc6c4;text-align:center;padding:24px;font-s
 <h2>Our Product Lines</h2>
 <div class="bar"></div>
 <div class="grid">
-<div class="card"><div class="img">&#9749;</div><div class="body"><h3>Tea, Coffee &amp; Cocoa</h3><p>Teas, coffees and cocoa for wholesale and export.</p></div></div>
-<div class="card"><div class="img">&#127850;</div><div class="body"><h3>Confectionery &amp; Beverages</h3><p>Confectionery, bakery products and non-alcoholic beverages.</p></div></div>
-<div class="card"><div class="img">&#128142;</div><div class="body"><h3>Precious Metals &amp; Jewellery</h3><p>Precious metals and finished jewellery.</p></div></div>
-<div class="card"><div class="img">&#129525;</div><div class="body"><h3>Textiles &amp; Linen</h3><p>Fabrics, clothing and household linen.</p></div></div>
+<div class="card"><img class="img" src="https://images.unsplash.com/photo-1455157823797-3019317cbcf0?w=800&q=80&auto=format&fit=crop" alt="Tea gardens on misty hills" loading="lazy"><div class="body"><h3>Tea, Coffee &amp; Cocoa</h3><p>Teas, coffees and cocoa for wholesale and export.</p></div></div>
+<div class="card"><img class="img" src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=800&q=80&auto=format&fit=crop" alt="Box of assorted chocolates" loading="lazy"><div class="body"><h3>Confectionery &amp; Beverages</h3><p>Confectionery, bakery products and non-alcoholic beverages.</p></div></div>
+<div class="card"><img class="img" src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=800&q=80&auto=format&fit=crop" alt="Gold earrings" loading="lazy"><div class="body"><h3>Precious Metals &amp; Jewellery</h3><p>Precious metals and finished jewellery.</p></div></div>
+<div class="card"><img class="img" src="https://images.unsplash.com/photo-1771098403201-8d0d32e2a062?w=800&q=80&auto=format&fit=crop" alt="Rolls of colourful fabric" loading="lazy"><div class="body"><h3>Textiles &amp; Linen</h3><p>Fabrics, clothing and household linen.</p></div></div>
 </div>
 </div>
 </section>
@@ -95,6 +96,6 @@ footer{background:var(--ink);color:#cfc6c4;text-align:center;padding:24px;font-s
 </div>
 </section>
 
-<footer>&copy; 2026 Everitt. All rights reserved. | everitt.in</footer>
+<footer>&copy; 2026 Everitt. All rights reserved. | everitt.in | Photos: Unsplash</footer>
 </body>
 </html>
