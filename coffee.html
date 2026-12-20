@@ -59,30 +59,10 @@ nav a:hover{color:var(--red)!important}
 /* Pack */
 .pack-sec{background:var(--cream);padding:130px 0;overflow:hidden}
 .pack-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-.stage{height:760px;display:flex;flex-direction:column;align-items:center;justify-content:center;perspective:1400px;user-select:none;-webkit-user-select:none}
-.scene{width:340px;height:600px;position:relative;cursor:grab;touch-action:pan-y}
-.scene:active{cursor:grabbing}
-.box{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(-8deg) rotateY(-24deg)}
-.face{position:absolute;left:0;top:0;width:340px;height:600px;backface-visibility:hidden;-webkit-backface-visibility:hidden;transform-origin:50% 0}
-.front{transform:rotateX(5.26deg)}
-.back{transform:rotateX(-5.26deg) rotateY(180deg)}
-.gside{position:absolute;top:0;width:110px;height:597px;transform-origin:50% 50%;clip-path:polygon(50% 0,100% 100%,0 100%);background:linear-gradient(90deg,#c9b48c,#e6d6b3 50%,#c9b48c);}
-.gside::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(90,60,30,.25)}
-.gside.l{left:-55px;transform:rotateY(-90deg)}
-.gside.r{left:285px;transform:rotateY(90deg)}
-.gbase{position:absolute;left:0;top:542px;width:340px;height:110px;transform:rotateX(90deg);background:#cdb68c;border-radius:8px}
-.floor{position:absolute;left:-30px;top:542px;width:400px;height:200px;transform:rotateX(90deg) translateZ(-56px);background:radial-gradient(ellipse at center,rgba(58,37,23,.32),rgba(58,37,23,0) 65%)}
-.pouch{position:absolute;inset:0;background:linear-gradient(180deg,#f3e8cf 0%,#efe2c4 60%,#e9dab9 100%);border-radius:10px 10px 26px 26px;clip-path:polygon(0 0,100% 0,100% 70px,96.5% 76px,100% 82px,100% 100%,0 100%,0 82px,3.5% 76px,0 70px);overflow:hidden}
-.seal{position:absolute;left:0;right:0;top:0;height:30px;background:repeating-linear-gradient(90deg,#e2d2ae 0 3px,#f1e5c9 3px 6px);border-bottom:1px solid rgba(90,60,30,.18)}
-.zip{position:absolute;left:14px;right:14px;top:50px;height:4px;border-radius:2px;background:rgba(90,60,30,.16);box-shadow:0 1px 0 rgba(255,255,255,.6)}
-.gusset{position:absolute;left:0;right:0;bottom:0;height:64px;background:var(--bean);border-radius:0 0 26px 26px}
-.gusset::before{content:"";position:absolute;left:8%;right:8%;top:-1px;height:22px;border-radius:0 0 50% 50%;background:#e9dab9}
-.gusset span{position:absolute;left:0;right:0;bottom:16px;text-align:center;color:#e9d8b6;font-family:Inter,Arial,sans-serif;font-size:.62rem;letter-spacing:.24em;text-transform:uppercase}
-.sheen{position:absolute;inset:0;pointer-events:none;border-radius:10px 10px 26px 26px;background:radial-gradient(120% 60% at 50% 100%,rgba(60,35,15,0) 55%,rgba(60,35,15,.18) 100%),linear-gradient(90deg,rgba(60,35,15,.22) 0%,rgba(60,35,15,0) 9%,rgba(255,255,255,.22) 26%,rgba(255,255,255,0) 44%,rgba(60,35,15,0) 78%,rgba(60,35,15,.16) 92%,rgba(60,35,15,.28) 100%),linear-gradient(180deg,rgba(255,255,255,.12) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 75%,rgba(60,35,15,.12) 100%)}
-.lbl{position:absolute;background-image:url("1797790539406_Highland%20Coorg%20Instant%20Coffee.png");background-repeat:no-repeat;mix-blend-mode:multiply}
-.front .lbl{left:20px;top:68px;width:300px;height:451px;background-size:754.2px auto;background-position:-67.8px -27px}
-.back .lbl{left:20px;top:84px;width:300px;height:410px;background-size:770.6px auto;background-position:-398.8px -79.3px}
-.pdate{position:absolute;left:42.6px;top:455.8px;width:118px;height:20.6px;background:#e6cc9a;color:#2b1f12;font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:16.5px;line-height:21px;letter-spacing:.04em;padding-left:4px;white-space:nowrap}
+.stage{height:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;perspective:1400px;user-select:none;-webkit-user-select:none}
+.scene{width:100%;max-width:560px;height:660px;position:relative}
+#pouch3d{display:block;width:100%;height:100%;cursor:grab;touch-action:pan-y}
+#pouch3d:active{cursor:grabbing}
 .shadow{width:300px;height:40px;margin-top:34px;opacity:0;background:radial-gradient(ellipse at center,rgba(58,37,23,.35),rgba(58,37,23,0) 70%)}
 .turn{display:flex;gap:10px;margin-top:22px}
 .turn button{background:none;border:1px solid var(--ink);color:var(--ink);border-radius:999px;padding:10px 18px;cursor:pointer;font-family:Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:.66rem}
@@ -160,7 +140,7 @@ footer .social:hover{color:#fff}
  .chapters,.partner{padding:100px 0 40px}
  .ch{padding:60px 0}
  .stage{height:auto;padding:10px 0}
- .scene{transform:scale(.68);margin:-95px 0 -80px}
+ .scene{height:500px}
  .shadow{margin-top:0}
  .wide .over{left:22px;bottom:22px}
  .contact::before{display:none}
@@ -209,14 +189,7 @@ footer .social:hover{color:#fff}
 <section id="pack" class="pack-sec">
  <div class="wrap pack-grid">
   <div class="stage reveal">
-   <div class="scene" id="scene" aria-label="Highland Coorg coffee pouch. Drag to turn it.">
-    <div class="box" id="box">
-     <div class="face front"><div class="pouch"><div class="seal"></div><div class="zip"></div><div class="lbl" role="img" aria-label="Front label: Highland Coorg, 100% Arabica Instant"></div><div class="gusset"><span>Highland Coorg &middot; Coorg, India</span></div><div class="sheen"></div></div></div>
-     <div class="face back"><div class="pouch"><div class="seal"></div><div class="zip"></div><div class="lbl" role="img" aria-label="Back label: medium roast, freeze-dried, made in India"></div><div class="pdate" aria-label="Packed on 03 December 2026">03 DEC 2026</div><div class="gusset"><span>everitt.in</span></div><div class="sheen"></div></div></div>
-     <div class="gside l"></div><div class="gside r"></div><div class="gbase"></div><div class="floor"></div>
-    </div>
-   </div>
-   <div class="shadow"></div>
+   <div class="scene" id="scene"><canvas id="pouch3d" role="img" aria-label="Highland Coorg stand-up coffee pouch. Drag to turn it."></canvas></div>
    <div class="turn"><button type="button" data-y="-24">Front</button><button type="button" data-y="156">Back</button><button type="button" id="spin">Spin</button></div>
    <p class="caps hint">Drag the pouch to turn it</p>
   </div>
@@ -330,27 +303,6 @@ footer .social:hover{color:#fff}
  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.12});
  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
 
- // 3D pack: drag to turn, buttons to face front/back, gentle idle spin
- var box=document.getElementById('box'),scene=document.getElementById('scene');
- var ry=-24,rx=-8,target=null,dragging=false,lastX=0,lastY=0,spinning=true,idle=0;
- function apply(){box.style.transform='rotateX('+rx+'deg) rotateY('+ry+'deg)';}
- function loop(){
-  if(!dragging){
-   if(target!==null){var d=target-ry;ry+=d*0.12;if(Math.abs(d)<0.3){ry=target;target=null;}}
-   else if(spinning){idle++;if(idle>90)ry+=0.25;}
-  }
-  apply();requestAnimationFrame(loop);
- }
- function down(e){dragging=true;target=null;idle=0;var p=e.touches?e.touches[0]:e;lastX=p.clientX;lastY=p.clientY;}
- function move(e){if(!dragging)return;var p=e.touches?e.touches[0]:e;ry+=(p.clientX-lastX)*0.5;rx=Math.max(-25,Math.min(15,rx-(p.clientY-lastY)*0.2));lastX=p.clientX;lastY=p.clientY;}
- function up(){dragging=false;idle=0;}
- scene.addEventListener('mousedown',down);window.addEventListener('mousemove',move);window.addEventListener('mouseup',up);
- scene.addEventListener('touchstart',down,{passive:true});window.addEventListener('touchmove',move,{passive:true});window.addEventListener('touchend',up);
- document.querySelectorAll('.turn button[data-y]').forEach(function(b){b.addEventListener('click',function(){
-  spinning=false;var t=parseFloat(b.getAttribute('data-y'));var k=Math.round((ry-t)/360);target=t+k*360;rx=-8;});});
- document.getElementById('spin').addEventListener('click',function(){spinning=true;idle=999;target=null;});
- loop();
-
  // word reveal + parallax
  var h=document.getElementById('words');
  var red=['Pure','Arabica.','Coorg'];
@@ -366,6 +318,104 @@ footer .social:hover{color:#fff}
   para.style.transform='translateY('+(-7+q*7)+'%)';
  }
  window.addEventListener('scroll',function(){requestAnimationFrame(tick);},{passive:true});tick();
+})();
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+(function(){
+ const wrap=document.getElementById('scene'), cv=document.getElementById('pouch3d');
+ const img=new Image(); img.src='1797790539406_Highland%20Coorg%20Instant%20Coffee.png';
+ const BG='#efe3c6';
+ function art(side){
+  const W=1024,H=1800,c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d');
+  g.fillStyle=BG;g.fillRect(0,0,W,H);
+  // crimped top seal
+  g.fillStyle='#e6d6b2';g.fillRect(0,0,W,86);
+  g.fillStyle='rgba(120,90,50,.16)';for(let x=0;x<W;x+=9)g.fillRect(x,0,3,86);
+  g.fillStyle='rgba(110,80,45,.28)';g.fillRect(0,86,W,3);
+  // zip
+  g.fillStyle='rgba(110,80,45,.22)';g.fillRect(40,150,W-80,8);g.fillStyle='rgba(255,255,255,.55)';g.fillRect(40,159,W-80,3);
+  g.fillStyle='rgba(110,80,45,.12)';g.fillRect(40,172,W-80,4);
+  // label (multiplied onto the pouch so its cream blends with the bag)
+  g.globalCompositeOperation='multiply';
+  if(side==='front') g.drawImage(img,138,55,611,918,61,196,903,1357);
+  else g.drawImage(img,795,158,598,817,61,214,903,1234);
+  g.globalCompositeOperation='source-over';
+  if(side==='back'){ // packing date
+   const s=903/598, x=61+(840-795)*s, y=214+(899-158)*s;
+   g.fillStyle='#e8d09f';g.fillRect(x,y,235*s,41*s);
+   g.fillStyle='#2b1f12';g.font='400 44px "Source Serif 4", Georgia, serif';g.textBaseline='alphabetic';
+   g.fillText('03 DEC 2026',x+14,y+47);
+  }
+  // bottom band
+  g.fillStyle='#3a2517';g.beginPath();g.moveTo(0,1610);g.quadraticCurveTo(W/2,1680,W,1610);g.lineTo(W,H);g.lineTo(0,H);g.closePath();g.fill();
+  g.fillStyle='#e9d8b6';g.font='500 30px Inter, Arial, sans-serif';g.textAlign='center';
+  try{g.letterSpacing='7px';}catch(e){}
+  g.fillText(side==='front'?'HIGHLAND COORG \u00b7 COORG, INDIA':'EVERITT.IN',W/2,1745);
+  return c;
+ }
+ function start(){
+  let renderer;
+  try{renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});}catch(e){fallback();return;}
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+  renderer.outputColorSpace=THREE.SRGBColorSpace;
+  const scene=new THREE.Scene();
+  const cam=new THREE.PerspectiveCamera(28,1,.1,100);
+  cam.position.set(0,1.3,13.6);cam.lookAt(0,.05,0);
+  scene.add(new THREE.HemisphereLight(0xfffaf0,0xa48a66,1.15));
+  const key=new THREE.DirectionalLight(0xffffff,1.7);key.position.set(4,5,7);scene.add(key);
+  const rim=new THREE.DirectionalLight(0xfff2dc,.7);rim.position.set(-6,2,-4);scene.add(rim);
+
+  const PW=3.4,PH=6.0,D=1.3,NU=60,NV=90;
+  const depth=v=>{if(v>=.9)return 0;const t=v/.9;return D*Math.pow(Math.cos(t*Math.PI/2),.55);};
+  const width=v=>PW*(1-.03*Math.sin(Math.PI*Math.min(v/.9,1)));
+  function panel(sign){
+   const pos=[],uv=[],idx=[];
+   for(let j=0;j<=NV;j++){const v=j/NV,w=width(v),d=depth(v);
+    for(let i=0;i<=NU;i++){const u=i/NU,s=u*2-1,x=s*w/2;
+     const z=sign*(d/2)*Math.pow(Math.max(0,1-s*s),.7);
+     pos.push(sign>0?x:-x,v*PH-PH/2,z);uv.push(u,v);}}
+   for(let j=0;j<NV;j++)for(let i=0;i<NU;i++){const a=j*(NU+1)+i,b=a+1,c=a+NU+1,d2=c+1;idx.push(a,b,c,b,d2,c);}
+   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
+   geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geo.setIndex(idx);geo.computeVertexNormals();return geo;}
+  function base(){ // lens-shaped bottom
+   const pos=[0,-PH/2,0],idx=[],w=width(0);const N=NU;
+   for(let k=0;k<=N;k++){const s=k/N*2-1;pos.push(s*w/2,-PH/2,(D/2)*Math.pow(1-s*s,.7));}
+   for(let k=0;k<=N;k++){const s=1-k/N*2;pos.push(s*w/2,-PH/2,-(D/2)*Math.pow(1-s*s,.7));}
+   const n=pos.length/3;for(let k=1;k<n-1;k++)idx.push(0,k+1,k);
+   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));geo.setIndex(idx);geo.computeVertexNormals();return geo;}
+  function tex(side){const t=new THREE.CanvasTexture(art(side));t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=renderer.capabilities.getMaxAnisotropy();return t;}
+  const mat=side=>new THREE.MeshStandardMaterial({map:tex(side),roughness:.62,metalness:0});
+  const pouch=new THREE.Group();
+  pouch.add(new THREE.Mesh(panel(1),mat('front')));
+  pouch.add(new THREE.Mesh(panel(-1),mat('back')));
+  pouch.add(new THREE.Mesh(base(),new THREE.MeshStandardMaterial({color:0xcbb68e,roughness:.8})));
+  scene.add(pouch);
+  // soft contact shadow
+  const sc=document.createElement('canvas');sc.width=sc.height=256;const sg=sc.getContext('2d');
+  const gr=sg.createRadialGradient(128,128,10,128,128,128);gr.addColorStop(0,'rgba(58,37,23,.45)');gr.addColorStop(1,'rgba(58,37,23,0)');sg.fillStyle=gr;sg.fillRect(0,0,256,256);
+  const sh=new THREE.Mesh(new THREE.PlaneGeometry(5.6,2.6),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(sc),transparent:true,depthWrite:false}));
+  sh.rotation.x=-Math.PI/2;sh.position.y=-PH/2-.01;scene.add(sh);
+
+  function resize(){const w=wrap.clientWidth,h=wrap.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();}
+  new ResizeObserver(resize).observe(wrap);resize();
+
+  let ry=-.45,target=null,drag=false,lx=0,spinning=true,idle=0;
+  cv.addEventListener('pointerdown',e=>{drag=true;target=null;idle=0;lx=e.clientX;cv.setPointerCapture(e.pointerId);});
+  cv.addEventListener('pointermove',e=>{if(!drag)return;ry+=(e.clientX-lx)*.012;lx=e.clientX;});
+  const up=()=>{drag=false;idle=0;};cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+  document.querySelectorAll('.turn button[data-y]').forEach(b=>b.addEventListener('click',()=>{
+   spinning=false;const t=parseFloat(b.getAttribute('data-y'))*Math.PI/180;target=t+Math.round((ry-t)/(2*Math.PI))*2*Math.PI;}));
+  document.getElementById('spin').addEventListener('click',()=>{spinning=true;idle=999;target=null;});
+  (function loop(){
+   if(!drag){if(target!==null){const d=target-ry;ry+=d*.1;if(Math.abs(d)<.002){ry=target;target=null;}}
+    else if(spinning){idle++;if(idle>90)ry+=.005;}}
+   pouch.rotation.y=ry;renderer.render(scene,cam);requestAnimationFrame(loop);})();
+ }
+ function fallback(){const c=art('front');c.style.cssText='width:70%;height:auto;margin:auto;display:block';cv.replaceWith(c);}
+ const go=()=>{ (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(start); };
+ if(img.complete&&img.naturalWidth)go();else img.onload=go;
 })();
 </script>
 </body>
