@@ -165,6 +165,57 @@ footer .brand{color:#fff}
  .line{padding:60px 0}
  .contact::before{display:none}
 }
+.enquire{padding:120px 0;background:#fff}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.enquire h2{font-size:clamp(1.9rem,3.2vw,2.7rem);line-height:1.15;margin:0}
+.info{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--line)}
+.info li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);font-size:1.08rem}
+.info .caps{color:var(--muted);padding-top:5px}
+.info a{color:var(--ink);text-decoration-color:var(--grey);text-underline-offset:4px}
+.info a:hover{color:var(--red)}
+.form{background:var(--cream);border:1px solid var(--line);border-radius:22px;padding:36px;display:grid;gap:20px;font-family:Inter,Arial,sans-serif}
+.form fieldset{border:0;margin:0;padding:0;min-width:0}
+.form .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form legend,.form label.f{display:block;font-size:.9rem;font-weight:500;color:var(--ink);padding:0;margin-bottom:8px}
+.form legend{margin-bottom:8px}
+.form .opt{font-weight:400;color:var(--muted)}
+.form .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.form .field{min-width:0}
+.form input:not([type=radio]),.form select,.form textarea{width:100%;box-sizing:border-box;font:400 1rem/1.4 Inter,Arial,sans-serif;color:var(--ink);background-color:#fff;border:1px solid #958b87;border-radius:10px;padding:12px 14px;margin:0;min-height:48px}
+.form select{-webkit-appearance:none;appearance:none;padding-right:36px;text-overflow:ellipsis;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%235c5250' stroke-width='1.8'%3E%3Cpath d='m1 1.5 5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+.form textarea{min-height:140px;resize:vertical}
+.form ::placeholder{color:#756a67;opacity:1}
+.form input:focus,.form select:focus,.form textarea:focus{outline:0;border-color:var(--red);box-shadow:0 0 0 3px rgba(206,3,3,.16)}
+.form [aria-invalid=true]{border-color:var(--red)}
+.form .tel{display:grid;grid-template-columns:minmax(132px,42%) 1fr;gap:8px}
+.form .pick{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.form button{font:500 1rem Inter,Arial,sans-serif;cursor:pointer;border-radius:999px;padding:15px 26px;border:1px solid var(--red);background:var(--red);color:#fff;transition:background .2s,color .2s}
+.form button:hover{background:var(--deep);border-color:var(--deep)}
+.form button:focus-visible{outline:3px solid rgba(206,3,3,.4);outline-offset:2px}
+.form button.alt{background:transparent;color:var(--ink);border-color:var(--ink)}
+.form button.alt:hover{background:var(--ink);color:#fff}
+.form .pick button{border-radius:10px;padding:10px 18px;font-size:.92rem;background:#fff;color:var(--ink);border-color:#958b87}
+.form .pick button:hover{border-color:var(--red);color:var(--red)}
+.form .pick button:disabled{opacity:.5;pointer-events:none}
+.picked{list-style:none;display:grid;gap:6px;margin:0 0 8px;padding:0}
+.picked[hidden]{display:none}
+.picked li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:3px 4px 3px 14px;border-radius:10px;background:#f1e9e6;font-size:.96rem}
+.form .picked button{width:40px;height:40px;padding:0;border:0;border-radius:8px;background:none;color:var(--deep);font-size:1.3rem;line-height:1}
+.form .picked button:hover{background:#e4d8d4}
+.form .choice{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form .choice legend{grid-column:1/-1}
+.form .choice label{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #958b87;border-radius:10px;padding:12px 14px;font-size:.98rem;cursor:pointer}
+.form .choice label:has(input:checked){border-color:var(--red);box-shadow:0 0 0 3px rgba(206,3,3,.12)}
+.form .choice label:has(input:focus-visible){outline:3px solid rgba(206,3,3,.4);outline-offset:2px}
+.form .choice input{width:18px;height:18px;margin:0;accent-color:var(--red)}
+.form .send{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form .err{margin:7px 0 0;font-size:.88rem;color:var(--deep)}
+.form .err:empty{display:none}
+.form .fine{margin:0;font-size:.88rem;line-height:1.6;color:var(--muted)}
+.form .done{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;font-size:.96rem}
+.form .done p{margin:0 0 14px}
+@media(max-width:900px){.enquire{padding:84px 0}.contact-grid{grid-template-columns:1fr;gap:52px}}
+@media(max-width:560px){.form{padding:26px 20px}.form .stack,.form .pick{grid-template-columns:1fr}.form .send{grid-template-columns:1fr}.info li{grid-template-columns:84px 1fr}}
 </style>
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
 <script type="application/ld+json">
@@ -220,7 +271,7 @@ footer .brand{color:#fff}
     <a href="#products">Products</a>
     <a href="#partner">Approach</a>
    </div>
-   <a class="pill-btn" href="#contact">Enquire</a>
+   <a class="pill-btn" href="#enquire">Enquire</a>
    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"></button>
   </nav>
  </div>
@@ -325,16 +376,55 @@ footer .brand{color:#fff}
  </div>
 </section>
 
+<section id="enquire" class="enquire">
+ <div class="wrap contact-grid">
+  <div>
+   <h2 class="serif">Everitt Trading LLP</h2>
+   <ul class="info">
+    <li><span class="caps">Office</span><span>F 704 Salarpuria Sattva Melody, Mysore Road, Nayandahalli, Bengaluru 560026, India</span></li>
+    <li><span class="caps">Phone</span><a href="tel:+919986734348">+91 99867 34348</a></li>
+    <li><span class="caps">Email</span><a href="mailto:sales@everitt.in">sales@everitt.in</a></li>
+    <li><span class="caps">WhatsApp</span><a href="https://wa.me/919986734348" target="_blank" rel="noopener">Message us</a></li>
+   </ul>
+  </div>
+  <form class="form" id="enquiry" novalidate>
+   <h2 class="serif">Send an enquiry</h2>
+   <fieldset>
+    <legend>Your name</legend>
+    <div class="two">
+     <div class="field"><label class="sr" for="q-first">First name</label><input id="q-first" name="first" autocomplete="given-name" placeholder="First" required maxlength="80" aria-describedby="q-first-err"><p class="err" id="q-first-err"></p></div>
+     <div class="field"><label class="sr" for="q-last">Last name</label><input id="q-last" name="last" autocomplete="family-name" placeholder="Last" required maxlength="80" aria-describedby="q-last-err"><p class="err" id="q-last-err"></p></div>
+    </div>
+   </fieldset>
+   <div class="two stack">
+    <div class="field"><label class="f" for="q-org">Organisation <span class="opt">(optional)</span></label><input id="q-org" name="org" autocomplete="organization" maxlength="120"></div>
+    <div class="field"><label class="f" for="q-country">Country to ship to</label><input id="q-country" name="country" autocomplete="country-name" required maxlength="80" aria-describedby="q-country-err"><p class="err" id="q-country-err"></p></div>
+   </div>
+   <div class="field"><label class="f" for="q-email">Email address</label><input id="q-email" name="email" type="email" autocomplete="email" required maxlength="160" aria-describedby="q-email-err"><p class="err" id="q-email-err"></p></div>
+   <div class="field"><label class="f" for="q-phone">Phone number <span class="opt">(optional)</span></label><div class="tel"><select name="cc" aria-label="Country code" autocomplete="tel-country-code"><option value="" selected>Code</option><option value="+91">+91 India</option><option value="+93">+93 Afghanistan</option><option value="+213">+213 Algeria</option><option value="+54">+54 Argentina</option><option value="+374">+374 Armenia</option><option value="+61">+61 Australia</option><option value="+43">+43 Austria</option><option value="+973">+973 Bahrain</option><option value="+880">+880 Bangladesh</option><option value="+32">+32 Belgium</option><option value="+975">+975 Bhutan</option><option value="+55">+55 Brazil</option><option value="+673">+673 Brunei</option><option value="+359">+359 Bulgaria</option><option value="+855">+855 Cambodia</option><option value="+1">+1 Canada</option><option value="+56">+56 Chile</option><option value="+86">+86 China</option><option value="+385">+385 Croatia</option><option value="+357">+357 Cyprus</option><option value="+420">+420 Czech Republic</option><option value="+45">+45 Denmark</option><option value="+20">+20 Egypt</option><option value="+372">+372 Estonia</option><option value="+251">+251 Ethiopia</option><option value="+358">+358 Finland</option><option value="+33">+33 France</option><option value="+49">+49 Germany</option><option value="+233">+233 Ghana</option><option value="+30">+30 Greece</option><option value="+852">+852 Hong Kong</option><option value="+36">+36 Hungary</option><option value="+62">+62 Indonesia</option><option value="+98">+98 Iran</option><option value="+964">+964 Iraq</option><option value="+353">+353 Ireland</option><option value="+972">+972 Israel</option><option value="+39">+39 Italy</option><option value="+81">+81 Japan</option><option value="+962">+962 Jordan</option><option value="+7">+7 Kazakhstan</option><option value="+254">+254 Kenya</option><option value="+965">+965 Kuwait</option><option value="+996">+996 Kyrgyzstan</option><option value="+856">+856 Laos</option><option value="+371">+371 Latvia</option><option value="+370">+370 Lithuania</option><option value="+60">+60 Malaysia</option><option value="+960">+960 Maldives</option><option value="+230">+230 Mauritius</option><option value="+52">+52 Mexico</option><option value="+976">+976 Mongolia</option><option value="+212">+212 Morocco</option><option value="+258">+258 Mozambique</option><option value="+95">+95 Myanmar</option><option value="+977">+977 Nepal</option><option value="+31">+31 Netherlands</option><option value="+64">+64 New Zealand</option><option value="+234">+234 Nigeria</option><option value="+47">+47 Norway</option><option value="+968">+968 Oman</option><option value="+92">+92 Pakistan</option><option value="+51">+51 Peru</option><option value="+63">+63 Philippines</option><option value="+48">+48 Poland</option><option value="+351">+351 Portugal</option><option value="+974">+974 Qatar</option><option value="+40">+40 Romania</option><option value="+7">+7 Russia</option><option value="+966">+966 Saudi Arabia</option><option value="+248">+248 Seychelles</option><option value="+65">+65 Singapore</option><option value="+421">+421 Slovakia</option><option value="+386">+386 Slovenia</option><option value="+27">+27 South Africa</option><option value="+82">+82 South Korea</option><option value="+34">+34 Spain</option><option value="+94">+94 Sri Lanka</option><option value="+46">+46 Sweden</option><option value="+41">+41 Switzerland</option><option value="+886">+886 Taiwan</option><option value="+992">+992 Tajikistan</option><option value="+255">+255 Tanzania</option><option value="+66">+66 Thailand</option><option value="+90">+90 Turkey</option><option value="+993">+993 Turkmenistan</option><option value="+256">+256 Uganda</option><option value="+380">+380 Ukraine</option><option value="+971">+971 United Arab Emirates</option><option value="+44">+44 United Kingdom</option><option value="+1">+1 United States</option><option value="+998">+998 Uzbekistan</option><option value="+84">+84 Vietnam</option><option value="+260">+260 Zambia</option><option value="">Other (type the code)</option></select><input id="q-phone" name="phone" type="tel" autocomplete="tel-national" maxlength="30" aria-describedby="q-phone-err"></div><p class="err" id="q-phone-err"></p></div>
+   <div class="field">
+    <label class="f" for="q-product">Products of interest</label>
+    <ul class="picked" id="q-picked" aria-label="Products in your enquiry" hidden></ul>
+    <div class="pick"><select id="q-product" name="product"><option value="">General enquiry</option><optgroup label="Tea, coffee &amp; cardamom"><option data-key="tea">Black tea</option><option data-key="coffee">Coffee</option><option data-key="green-cardamom">Green cardamom</option><option data-key="black-cardamom">Black cardamom</option></optgroup><optgroup label="Beverages"><option data-key="coconut-water">Tender coconut water</option></optgroup><optgroup label="Jewellery"><option data-key="silver">Silver jewellery</option><option data-key="fashion">Fashion jewellery</option></optgroup><optgroup label="Textiles"><option data-key="bed-linen">Cotton bed linen</option><option data-key="towels">Cotton towels</option></optgroup></select><button type="button" id="q-add" disabled>Add another</button></div>
+   </div>
+   <div class="field"><label class="f" for="q-message">Your requirement</label><textarea id="q-message" name="message" required maxlength="1200" placeholder="Quantity, sizes, packing, delivery date&hellip;" aria-describedby="q-message-err"></textarea><p class="err" id="q-message-err"></p></div>
+   <fieldset class="choice">
+    <legend>Preferred method of response</legend>
+    <label><input type="radio" name="reply" value="Email" checked> Email</label>
+    <label><input type="radio" name="reply" value="Phone"> Phone</label>
+   </fieldset>
+   <div class="send"><button type="submit" value="email">Send enquiry</button><button type="submit" value="whatsapp" class="alt">Send on WhatsApp</button></div>
+   <div class="done" id="q-done" role="status" hidden><p id="q-done-text"></p><button type="button" class="alt" id="q-copy">Copy the enquiry</button></div>
+   <p class="fine">Your enquiry opens in your email app or WhatsApp, ready for you to press Send. You can attach a specification or photo there. This website does not store your details.</p>
+  </form>
+ </div>
+</section>
+
 <section id="contact" class="contact">
  <div class="wrap">
   <h2 class="serif">Let&rsquo;s trade.</h2>
   <div>
-   <p>Tell us what you are looking to source, and we will get back to you.</p>
-   <dl class="details">
-    <dt class="caps">Email</dt><dd><a href="mailto:sales@everitt.in">sales@everitt.in</a></dd>
-    <dt class="caps">Phone</dt><dd><a href="tel:+919986734348">+91 99867 34348</a></dd>
-    <dt class="caps">Office</dt><dd>F 704 Salarpuria Sattva Melody, Mysore Road, Nayandahalli, Bengaluru 560026, India</dd>
-   </dl>
+   <p>From India to your market. Follow us, or message us any time.</p>
    <div class="socials">
     <a class="pill-btn caps" href="https://wa.me/919986734348" target="_blank" rel="noopener">WhatsApp</a>
     <a class="pill-btn caps" href="https://www.facebook.com/everitttrading" target="_blank" rel="noopener">Facebook</a>
@@ -389,6 +479,70 @@ footer .brand{color:#fff}
  header.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
  document.addEventListener('click',function(e){if(!header.contains(e.target))set(false);});
  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&header.classList.contains('open')){set(false);btn.focus();}});
+})();
+</script>
+<script>
+(function(){
+ var form=document.getElementById('enquiry'),E=form.elements,sel=E.product,list=document.getElementById('q-picked'),add=document.getElementById('q-add'),done=document.getElementById('q-done'),items=[],text='';
+ function v(n){return E[n].value.trim();}
+ function draw(){
+  list.textContent='';
+  items.forEach(function(n){
+   var li=document.createElement('li'),t=document.createElement('span'),b=document.createElement('button');
+   t.textContent=n;b.type='button';b.textContent='\u00d7';b.setAttribute('aria-label','Remove '+n);
+   b.addEventListener('click',function(){items=items.filter(function(x){return x!==n;});draw();sel.focus();});
+   li.appendChild(t);li.appendChild(b);list.appendChild(li);
+  });
+  list.hidden=!items.length;
+  sel.options[0].textContent=items.length?'Choose another product':'General enquiry';
+  [].forEach.call(sel.options,function(o){o.disabled=!!o.value&&items.indexOf(o.value)>-1;});
+  add.disabled=!sel.value;
+ }
+ function take(){if(sel.value&&items.indexOf(sel.value)<0)items.push(sel.value);sel.value='';draw();}
+ (new URLSearchParams(location.search).get('product')||'').split(',').forEach(function(k){
+  [].forEach.call(sel.options,function(o){if(k&&o.getAttribute('data-key')===k)items.push(o.value);});
+ });
+ draw();
+ sel.addEventListener('change',function(){add.disabled=!sel.value;});
+ add.addEventListener('click',function(){take();sel.focus();});
+ function err(n,msg){
+  document.getElementById('q-'+n+'-err').textContent=msg;
+  if(msg)E[n].setAttribute('aria-invalid','true');else E[n].removeAttribute('aria-invalid');
+  return msg?E[n]:null;
+ }
+ form.addEventListener('submit',function(e){
+  e.preventDefault();
+  var phone=E.reply.value==='Phone';
+  var bad=[
+   err('first',v('first')?'':'Enter your first name.'),
+   err('last',v('last')?'':'Enter your last name.'),
+   err('country',v('country')?'':'Enter the country to ship to.'),
+   err('email',/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('email'))?'':'Enter an email address, such as name@company.com.'),
+   err('phone',phone&&!v('phone')?'Enter a phone number, or choose Email below.':''),
+   err('message',v('message')?'':'Tell us what you need.')
+  ].filter(Boolean);
+  if(bad.length){done.hidden=true;bad[0].focus();return;}
+  var all=items.slice();if(sel.value&&all.indexOf(sel.value)<0)all.push(sel.value);
+  var what=all.join(', ')||'General enquiry';
+  var lines=['Hello Everitt,','','Products: '+what,'Ship to: '+v('country'),'',v('message'),'','Name: '+v('first')+' '+v('last')];
+  if(v('org'))lines.push('Organisation: '+v('org'));
+  lines.push('Email: '+v('email'));
+  if(v('phone'))lines.push('Phone: '+(v('cc')?v('cc')+' ':'')+v('phone'));
+  lines.push('Please reply by: '+E.reply.value.toLowerCase());
+  text=lines.join('\n');
+  var wa=e.submitter&&e.submitter.value==='whatsapp',a=document.createElement('a');
+  if(wa){a.href='https://wa.me/919986734348?text='+encodeURIComponent(text);a.target='_blank';a.rel='noopener';}
+  else a.href='mailto:sales@everitt.in?subject='+encodeURIComponent('Enquiry: '+what)+'&body='+encodeURIComponent(text.replace(/\r?\n/g,'\r\n'));
+  document.body.appendChild(a);a.click();a.remove();
+  document.getElementById('q-done-text').textContent=(wa?'WhatsApp':'Your email app')+' should now be open with your enquiry. Press Send there to finish. If nothing opened, copy the enquiry and send it to sales@everitt.in.';
+  done.hidden=false;
+ });
+ document.getElementById('q-copy').addEventListener('click',function(){
+  var b=this;
+  function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy the enquiry';},2500);}
+  function old(){var t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();var y=document.execCommand('copy');t.remove();if(y)ok();else b.textContent='Copy did not work';}
+  if(navigator.clipboard)navigator.clipboard.writeText(text).then(ok,old);else old();
+ });
 })();
 </script>
 </body>
