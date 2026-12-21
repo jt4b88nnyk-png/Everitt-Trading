@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coco Bay | Tender Coconut Water | Everitt</title>
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAb8ElEQVR4Xu1dCXRV1RU9f0oCCYSMoMwBrXYpsFjWpS3Fspxqax1AhgoiAg6gUVDUttZhYWtxAKllEFoVBG1BkEHAVrGllGpbFSuirRQjU4AQAmSC/P+T/7vOefe+/5IA+e/lXv57N3ev5apazH9J9tv33DPs49saCMRBQ0MR+BX5PjQ0CJrQGkpBE1pDKWhCaygFTWgNpaAJraEUNKE1lIImtIZS0ITWUAqa0BpKQRNaQyloQmsoBU1oDaWgCa2hFDShNZSCJrSGUtCE1lAKmtAaSkETWkMpaEJrKAVNaA2loAmtoRQ0oTWUgia0hlLQhNZQCprQGkpBE1pDKWhCaygFTWgNpaAJraEUNKE1lIImtIZS0ITWUAqa0BpKQRNaQyloQmsoBU1oDaWgCa2hFDShNZSCJrSGUggq9d20BJ8P6K943PhfmYjFnH91nw98gYDz/74lxGIQb83zuRhtitDx+nrAtblIZZnrc/Hrt4aQ+JwN9fXSaIPP5w8GjRdbMbQNQvt8EG9ogLTu3aH7/Pngb9cOAMmNKsWVmv9yrept/f+a/vLxn1FF/ZaoLRYDXygEh379azi2di0E0tLoc5MGe85Q586QN25c4tn4Z+BnxuOJr8lPGwYf+3P0majyfj+9uPFo1DyV8EU7vnUrVL33npKkbhuEZohHIpA1aBAEsrOT5pgTBPPzoXLDBkfHOpKwobYW8u+4A9KKipx8fIuor6iAL849F+qPHTNeAoWUum1cCuNx8KelQbisDA7NmmWoXCRCSibyL8CvF41Cu379oNM111DY4MOjPVnE4/Tn62tqYP9jjwHFuviceJoI+isWDkMwL49emBieKDJj9RTAtzUQUC+QOhnw+K2vh7SuXeH87dsh0LGj8acEXw7xBUGS1GzeDDsuu8wgtB0FxOdBomVmwjc//RTSevUy/ntraNMasDArun8/fNGvHzRUVoKvSejiZbQNhUbEYuAPhaBu3z44smQJEdlWfJskkMwYm2cNHgwdLr8cYqjSdlSQq3R1NZQ9/7zxnHZeiJaAL3YsBqGuXSF/4kSIsRdQFbQdQuPlCMni80H5b34D8XDYIJpIspjBunHodb7/fuPf2PwMJFwgEICKV16B8M6dRpwrMM3GFblwyhRIy8uDGF4aBZ9UqUKbIjSSIhAKwfEdO+Do8uWG+gkkCgd/UTpceSVkDhxoxNJOVLqmhjIm0lT6rLMg/847lYql2xahLSp98Fe/MlRa0i0fXxRM4RXed58RMthV6YYG8Pv9FB5Fdu2SptIF99wDafn5yqh0myM0qXQwCMf/8x84+sYb8lSavSg5I0dCVv/+RqHEzsUOMzOhEEQrK6F83rwzo9J2ns+laHuEZpkNjCPLnnmG0lhSVJqFM770dCiYOtWI322SgKt0xcsvQ7S0VLxKs5cOT5H0wkK6wHo9lm6ThEaioErXfvYZVK5dK1+lb7oJ2p9zjkEYOyrIVDpSUQGH588Xr9LspQsWFED+pElGLG3n+VyINkloU6UBoHzWLMpP081fNBhh/JmZFKvGWJbFDrhKH37pJagvLxd+mvCMR/5ddymh0m2W0KTSoRBU/+MfULVuHSmnlLw0O9Zzb7kFMrp1My5fdlQQVToYhPDBg1A+Z47404Tnpbt0IVJ7vXrYZgnNVRpR9vTTRoXPDtGSBVPpQE4O5N1+uzOVxqKQ3w/lc+dShU94Xpq9dAV33w1pBQWezni0HUKfpMeYjvNgkFS6+t135VUPWWmZGo6wkGH38sVUGmPpipdeEq/SPJYuLDSqhx7u8WgbhGb9EQ2RSDNd5apc9uyzlCuWEktbjvXcsWMdEQazJKjShxcsgAbskhNc5eQvHeWlc3Lsv3QugfqE5umzUAjyRo9OTKwwcJWu+vOfoWrjRnmxNFNpLDeHsrPtH+sYdgSDUFdaKkel+Ut39tmQP3my0eMhIwSTDLUJzTIXGIP2WLAAei1dCu369zfiWEspmv/iDp0BlU7r0QNyR49ulUqXzZwJDUeOiM948Lz01KmQ3rmz/TSjC6Auodn8IMarPRcsgNxbb6WQomDSpGbda6ZKv/ce1Pztb9Jj6YLiYghkZFC60FYhg6l0+MABalwS3ovCY2nsl+Y9HjLSmRKhJqHxl4CTH9EodJ85ky5jNIYEAJ1GjoR2vXs3S5+hOuFl6NDs2QbJZPwi2bGecd55kDNsGDQ4aN2kWNrng0Nz5kBDdbV4leYX2EmTnF1gUwz1CM2yGXgB7Proo1B4//1G4SQUMtoys7Kg4L77mqXPePXw2Lp1cPzDD415PDvzgHYQj0PnadOMmUO7w7C8r3vXLjiyaJF4lbZcYPE081rGQzlCY2wcDYehy5QpcNb06QaZWbzMY0QcQD1ZkQP/HBY+Dj71VKM8tUjQAEA8Du0GDICcoUMNlbYzpsU6BkmlZ80yJk4EdwyaKu3BvLRShKZ5PCTz5MnQ7fnnzXEoM3zgRY7sbCI1XQ4tN3kkP/Z4VKJKf/wx/WKlqDRrJ8XLF2YubH8GU+kTqNKvvSZVpfOxGOShHg9lCI1kRmUuGDcOus+dm6j8NYmFufrkTZwIoY4dm6XPUEGx1ZOGaSXF0lyl2198MWRfdZX9AQBLX/fhuXMhVlcnTaUL7r0X0rt08UxeWglCc2XOHzkSer70ktFcj8p7sosdixHTevakzEdT9aFYOhCAo2++CSe2b5er0gBQOG2a8Rl2J2dYX3ftF1/AsRUr5Kl0586e6sTzPKE5mXNvuAF6seFX6ps7TZaCqzTO/FGRw5o+Y0OqDXV1cOjpp6WqNJKyw/e+Bx2HDLE/TMvcn6ive8YMiJ04IV6leY/H5MmQcfbZnshLe5rQnMw5P/gB9P797xOWAS1VuLhK9+oFuaNGNbvJmyq9YoVUlabRLJ+PYmmCzTEtU6U//xyOyZi+4Xnp/HzACyKdZjLSmQLhWUJzMnccNAh6L1sGvowMW/4V5k3+nnuaFzm4lUBdHZSzIVUZ4P0YHb//fci6+GLKm9sapmUnEX4vOEyLuXbR5WprY5UXqoeeJDQnc+aAAVC0ahX4s7KMMf+WlNkKVGlMn11wAeSOGGGkz6wZDzakinOHkd27hbdsclC8HwxC4QMPGAaSNlWa589rtm5NTN+IzJ+z04xUmvdLu1ilPUdoVDBMzbW/4ALou2ED/aBtk5nBx9NnDzwAgfT0xukz1rKJQ6pSrAT4M2COPBaDTjfeCFnM8oBMIO0Ai0kAcHDGDLkqfdddrq8eeorQlFKLRKBd377Qd906QF8JUiM7ymwFL3L06wfZ117brMjBG+srFi2CyJ498lQaQxy0PODDtE5UOhSCmo8+gqr168X3oliqh5judHP10DOE5mRGb7q+b79NaTfuI9cqcJejadPAjwS3lqK5lcDRo+S2JNzwhas0tzzAYdrzz7dvecBjaZy+mTmTTCNFhwVm++u990Jabq799tczBE8QmhqHIhEIFRZC37VrIb1vXzFkZsbkqMSZl1wC2egY2qRhyLQSWLRIyvgTJyO9nBkZpjGNXUKaM5JbtkD1X/4ivq/b2i/tYpV2PaGJzNEoWcD2Xb8e2g0cKIzMiZtZnOLYsx57zChFNzFCx38XOXyYpkWkqTSbQMm79VZof955lPGwHUqxyxpN3zDVFglzqsXFnnjuJjSSub6eshh9Vq+G9hdd1KjZSBiYXW31pk2JLIMljuUtmzjPVy+hsd5Uacx4oEpjh6CDcTCzr3vjRqj9+9/FdwxylUZPPJf6S7uX0Kx909++PfRZtQoyBw0yyGyzM60l8K+JmYy9Dz10cncj3rJZWgpHeTOQyNRY01h65EjI6N7dUWWOOgZjMSjDXhSZKo2zhy6Mpd1JaN4OGQhQBbDDFVdIJfPhF1+EvVOmkE8HHdsnyTKYVrxz5kAcm4EED6laVRrN2HGqxUlljjoGAwGjY3DrVnkqjbOHLnQudR+hGaFwSLP3q69C9o9+JJXM6O65e9KkxAKdU6XMLFa8Ulo2m6g0tm1m9Ohh35gGL7rBIKU3aUZSpkoXF7vOX9pdhGbtmti+2WvhQsgZNUoqmY+tXAm7brvNIDOihfwvV+lDzz0nz4qX92x36gTYFOTIPoyp9NGVK+HEtm3iOwYtsTSZ57jIx8M9hOZkjkah5+zZlMCXGTNXrlkDJTffnOjMS6aYwVS69r//hWOrVolv2eQqzU6pvPHjDb85Bw77pNLRqGnFKxpmXhpV2kX+0u4gNNupR0OtM2bQzJ9MMle98w6UjBxJuwopXrfZi0zNQDNnyrMP4/0TBQWQO2ZMM9uFZMA7BjE8Cv/vf+KrnNa8NM94OK3YCkTqCc2GWutxqPXxx6Hzww9LSc3xFwS3U5XcdJPR88D6KOyANwNVf/QRVL71lvgycxOVRtOXYIcO9lXasiJOVi9KI7cl9MSza8sgASkndKOh1ieeaD4HKABUhUM/6A8+gK+uvx5i1dVU5rarzCZYM9ChZ54xVrDJUCbWDZjepw/k/vjHjub6zLUWS5fK6UWxxNIFvBNPxs/CBlJKaN4513nixMRQ66lGpxyC93uc+Pe/iczoC4erHmyPPFlgqjRa8aJ9mKRhWpq8icepHO7ImMay1qJi4UIpVU5zqqW4GNJxqsVJhVMgUkZo/EFgmJF/883Q47e/TSidyF5bdvsOf/kl7Lz2WoiWl9NG2daQ2QTLlZe/8IK5R1s4mEpnfPObhjGNg9OAVNrno7UW9YcPi8+fW7YAOM3KiERKCM0nqzsOHgy9Fi9OEEIwmfHrhb/+msgcKS21v0z+NCCihEJQuX69WcBwHMKcDnhhRQuz4mKjG9DmBZZUOi0NThw4QP7SJPqCq5zc7gH9pZ1mZUQhJYTma87QJIWOqGRSZk6A6hEOQ3TfvkTTkSDwtFj2D39I3X985bBQcN8Qn492rDRqmkoWrLkrLTubNtsSBMe51IMSCEDVH/9Ie8qlVFGTREoITfnctDSo/fRTwAsLv1wIBesFQR+5vLFjDe8LQb9Ic55x8GCaZ0TjGuEeHvG4QWC/H/bcdReUL15sFIDsKDQv42MLwbJlkDVokPBLLL9wV//pT/D12LHUFpBKpIbQFqMUzOfGjh8XPoKP4D3FOGIVzMw0jtpWhjUULoXDkNmvHzVN4UIg4erMyIyfta+4GMoWLIBgerp9Mvt8lErDqmvHq682hhcEvdQE1jte98UXVKTCvD5lj2SduEkgZYQ2F2B++SUcXbZMTtWNpZXSzz0XcoYPbzYIaxd8aia9qAj6vPUWBHJz6ZcqlCQsxsXPOvD443BwzhwINZ13TAYW99XccePEF6rwpEAfwYMH4auhQ6mttrXZIxFIHaEtRinl6EMnwc6KVJoPwmI3HWY4HF6IzEGD/Hzos2YNGZfT17I70NoCzHbW2bOhdPp0CPJntqF6FBJFInDW1KkJ91WRbbfMTyRWWwslw4bBiS+/bNXPViRSSmiu0jWffSZvTTEfhO3fHzrdcIMjT2au9LgVts/KlWR9YHU1FQVO5iOLF8PeqVOpnZXiaLtkDochf9Qo6Io7GB14UJ8WGA4xkdg1ejRUv/8+hUNOhUI0Uktoi0pjB5u0NcV8EPbhhw0lsXuxAqB21l6vvAJZgweLP77x58CGF9ABadf48S23s54E5mX1u9+FnujwfzqPPydAMjP/kr333AMVa9YYZLbrcS0RKSe0qdLbtkGlpA42cvuMxaD9wIGUZqOMRzKhAtsEgKnFnvPmSW9nrdm0Cb6+5ZZExsSOMrPLKs4jFr3xBvjRSYpiLnEbcnlGA/2zy+bPN2J7F5EZkXpCsx86mQ4++6zRNCTwl2CCq/RDDyWdk+bVzK7Tp5MDp5QOQNZncvyjj+hyFY9EbHfG0dgVTsV36QJ91q6FYOfOjs13TgUzHHrtNSh95BHXxMxN4QpCN7KzWrNG/Ah+U7uCq69uUaXNi9W990KXRx+VEzOz+BZL89RncvQoZQps5Zr5IHGHDtDnzTch/ZxzhKfnzFzzxo2JcMhmbH+m4ApCW1UajzPpKv2Tn5y2jMzN0/Fi1Q1NEPlEhsiTg5EZq5g7r7sOIvv3G30mdrIwvHDi90PvpUsh89JLxZ8i1lwz9pDzE9RGOHQm4RpCmyr9ySdw7M03pao0Vsyyr7zypCrNL1adrrgCerz8snGxEu3kz3K4uGsQyVy3Y0dzb72WwDd91ddDj7lzIfu668STmT1nPeaab7zRNbnm08E1hG4US+MyeYwlTzGB3SowZSmYOrXZ1+ftrB0uuQSKVq4Ef7t2wi9WvKqIOVwkSe0nnxhktnm5wvieNn39/OfG2jrRFg/s50S55uHD4QS+dHZPkBTAVYRupNKrV0vp8eBTKh2vvBI6fPvbhkNRIGBWAdHVFAsnaCXg1NX01DcrMswl7BozBio3b3aU9uLxfeH48XDWk0/KyTWzPpLdEyZA1ZYtrso1e0eh6fbmMzIeVpUWDO6cjy2ZSDFcCo9ql9atG/TF3GphoRHLiux7sDQb7Z44EY6sXu0o7WWGRNdcAz0WLjz9PhmH4JfV0gcfhIplyxy9dKmCqxQa0SjjgdawEhZg8ikLrByiJ3O0ro688zBLkFZUJEfx2OVq3333QfnLLzsiidkYNWAA9EYHJ7+/xX0ydsFDl/LZs+HAc88ZpXeb4VAq4TpCN1NpjA1FZhfYKUCZi/R0Gm/ypaURmdt/61vy0nPBIBx44gk4+MILjo5va2NUX2yMysmxtYIjGXAyV65eDXuspXcPwbc1EEgEdi4CFTWiUei7YgV0GjZMimpieIO5X5w3zBoyxOicS6aCaAOm4s2ZA7uLiw3Fs5nD5Y1R2N33jU2bIOPCC4X/PPhz4lroHZdfnmjptdMm4AK4l9BYyo1GIeuii+BcdNJEoomMaZvC7o6WJGBW15YsoeZ3Kpqwxp6kwVpg0ZX0nPXrIeuyy8RnNNj3Ht65E3Zcdhn5YNvOibsE7gw5rLH0hx9CFfpfSIiljaDd8IYW/bKYx/fatbbsxhqBpS0x/u69aJFUMuNJVXLjjc4KPC6CawnNY13EQcx4yOrxYAUKkeClYjK1wUkOBH6OneObFXNw4qTn/PnQCc1xJOWace4Sq4C127fbL/C4DK4mNGU8cBnOv/4FZl7aTmk4FeCl4s8/h68w9q+tpbSgLTIj/9nESbcZM2idmnAy8+lvvx/2Tp4Mle++6yjz4ja4mtD0Q+drFiTmpYWBXSqjpaXw1XXXkQ+GEx8Q6iWJRKBLcbF0a7SDTz4JhxymEd0I1xMaSUIq/fHHcExSJ54QsL6HWFUVdc7VlZQ4KhWbjVHDhhmNUXziRGDqkqt9xeLFsO+xxxw9p1vhfkKz+BPb1MmXWUZeurVgJW2ci8S+B3z5mi3yTAJmFXDIEOiJ9g4s9BBKZtZ/XfPee7DnzjshwK0RXNo9ZxeeILQ1lq5at05exsMJrCXtCRPg6DvvOIpFrfYIRStWGBMnbBhVFLja123fDl8NHy6vASyF8AShuUojyp55xvjFCDyCWwOz72HaNDj8+uvO+jPYxAlOkuO2Lyn2CKynu76sjC6r9WyYwNZ8pQfgGUJzla7+4AOoevttV6g0j0VxdOzAzJmOlLnR6rqVKyGtd2+jd0JkxdIaEt10k9EK6qJJbZHwDKEbqTRbhpNKlTargK++CvseesjZxco6cfKHPyT2MAr20DAtxW6/PdEK6qGGIzvwFKFNld68OaUqzclMM3YTJyY85+xcrKyFkxdfpGl0WblmDGn2P/IIlC9d6uwU8RA8RWirSuPsoTkedQbBswQnPv0USkaNSiyKt0NmNrSLvSpdf/lLyJswQQ6ZWWXx8Lx5sP+ppxIuTArDc4Q2VXrLFqjcsOHMxtIsJxzZtYtyzfUVFUlbIljBc82Fd9wBXX72M6ktq7iAc09xsSMXJi/Cc4S2qjQtlnSwE9sR+MBoRQWRObx7t6O4meea866/HrrPmyencMJePPT6+HrMmMS3a/MU8SI8SWiu0lUYS+OOE1mdeBzcnPD4cSgZOhRqt21zlCUwrbq+8x3o9frr1K8heqcMT89F9u6lZ0VTedu+0h6GJwndSKVnzmT/KM7yqhG4OSEA7B47ll4iJ35uvHDSDq26cKK8fXvhhRPzxauuplbQ8N69jk4RL8OzhEaVRuWpevddqPnrX+WotNWc8O674fDKlc7IzNZChNCKd9Uqw6pL1hBuLAZf33yz4/K71+FZQvNMAe6Zxk48q2qLgmlOOH26c3NC3POCcX56OhQtX04rMqgFVmThxGKSvu/+++HIunWOXjwVwLa2exBsNyD2GueMHm3wWeC3Yaa8Fi6EfY8/7uzo5rnmaBSKliyhuUUpuWaWnsPmLRzCdaMr6JmCNxXaWpT43e8gFwktcIzKOj61Z/JkSnnZNie07i+fNUu6FS/OLe598EEjPef2IQiJ8B6huadbNAo9nn8e8m67TajbJidz7T//CSX4ovBUl82UF618jkTg7J/+FAqnTpWjzKwVFCuWu2+/PbFOzeazqgRvEZotukeXo26/+AUUTJkiliiMIOGSEkp5xWtqHKW8eHqucNw4OBvdVEWvhbDEzCe2bYOSESMSvtJtmMwITxGaL7pH1evyyCNiK2zcERSnn2+4wfH0s9mkf9VVtPKZDG0E7y/nuebogQO0tIe3gtqdW1QRniE0J0qXSZMM1eNrJUTkn3l7ZSRCalf72WfOCid8h+GFFwJ2z+Ez00VVxDNyWIs82Aq6c6ejZ1UVniC0WS4eOdIoF4s0ILdOnIwfD5UbNzpKeZlN+t26QRE26aNVl8CLKoE/K7qXjh2b2EClaCuoE7ie0NYjnC+6F6l6VqfN8tdec0Rms0k/O5sKJ7iYU7h7qSVupg1UDos8qsPVeWjytwuHocOll9KuaggGExkNEakpVPpQiNYzo9Omo42t3EDG5yNH0PYXXWSY4mDhxI6xTAugFy8UoumYsnnz2nSu+XRwrbcdV73MgQPhG++/Tw6hMnB0+XJyDXLkO8fiY/QOwR2GlA+XCNxh+NWIEc6ftQ3A3QrNxvixnIurEZruFuQbTU//yrL6oTWfjH+PnW4+HxHaXH1hN+XFejRyR4yADkOGQHjHjpN75DU1aLReEvln8kwI/7O8KQpPkWCQvjYapdPPwK7hYxuCexWaATe4yvT7DSC5OEkcAnexmNPTJ3spknlRmmZCrKT1+SBWV2ccCDhvmMzXa6NwtUIjMBSgPG4yONUvuqlKs1ABQZe3VhIETw/HONVipCYqbg7OtvJZVYfrCY1Hruu9I0QXTk4GTeSk4H5CewWacK5Akme5hoY3oAmtoRQ0oTWUgia0hlLQhNZQCprQGkpBE1pDKWhCaygFTWgNpaAJraEUNKE1lIImtIZS0ITWUAqa0BpKQRNaQyloQmsoBU1oDaWgCa2hFDShNZSCJrSGUtCE1lAKmtAaSkETWkMpaEJrKAVNaA2loAmtoRQ0oTWUgia0hlLQhNZQCprQGkpBE1pDKWhCaygFTWgNpaAJraEUNKE1lIImtIZS0ITWUAqa0BpKQRNaQyn8H/WIRdZhk4/rAAAAAElFTkSuQmCC">
+<meta name="theme-color" content="#ce0303">
+<meta name="description" content="Coco Bay tender coconut water from India: nothing added, 0 g fat and naturally occurring potassium, in 200 ml. Available through Everitt.">
+<link rel="canonical" href="https://everitt.in/coconut-water.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everitt">
+<meta property="og:url" content="https://everitt.in/coconut-water.html">
+<meta property="og:title" content="Coco Bay | Tender Coconut Water | Everitt">
+<meta property="og:description" content="Coco Bay tender coconut water from India: nothing added, 0 g fat and naturally occurring potassium, in 200 ml. Available through Everitt.">
+<meta property="og:image" content="https://everitt.in/share-coconut-water.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Coco Bay tender coconut water">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Source+Serif+4:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--red:#ce0303;--deep:#9e0202;--ink:#161212;--grey:#a39b98;--muted:#5c5250;--line:#e9e3e0;--bean:#3a2517;--crema:#c9a36a;--paper:#f4ecdc;--cream:#faf6ee}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Source Serif 4",Georgia,serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+.serif{font-family:"Young Serif",Georgia,serif;font-weight:400}
+.caps{font-family:Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;font-weight:500}
+.wrap{max-width:1180px;margin:auto;padding:0 40px}
+
+/* Header (same as home page) */
+header{position:fixed;top:0;left:0;right:0;z-index:20;transition:background .4s,box-shadow .4s}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;transition:height .4s}
+header.scrolled{background:rgba(255,255,255,.97);box-shadow:0 1px 0 var(--line)}
+header.scrolled .wrap{height:66px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+header.scrolled .brand{color:var(--ink)}
+.badge{position:relative;width:42px;height:42px;border-radius:9px;background:var(--red);flex:none}
+.badge::after{content:"";position:absolute;left:6px;top:8px;width:30px;height:26px;background:url("Everitt%20Geometric%20Emblem%20Logo.png") -30.6px -15.6px/91.4px auto no-repeat;mix-blend-mode:lighten}
+.brand span{font-family:"Young Serif",Georgia,serif;font-size:1.55rem}
+nav{display:flex;align-items:center;gap:30px}
+nav a{color:#fff;text-decoration:none;transition:color .3s}
+header.scrolled nav a{color:var(--ink)}
+nav a:hover{color:var(--red)!important}
+.pill-btn{border:1px solid currentColor;border-radius:999px;padding:11px 22px}
+.links{display:contents}
+.menu-btn{display:none}
+
+/* Hero */
+.hero{position:relative;height:100vh;min-height:560px;overflow:hidden;color:#fff}
+.hero-bg{position:absolute;inset:-6% 0 0 0;background:url("https://images.unsplash.com/photo-1673118857603-6ded0315bc4f?w=2000&q=80&auto=format&fit=crop") center/cover;transform:scale(1.08);animation:drift 18s ease-out forwards}
+@keyframes drift{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.1) 35%,rgba(0,0,0,.15) 55%,rgba(0,0,0,.6) 100%)}
+.hero-inner{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:44px}
+.hero h1{font-size:clamp(3.4rem,10vw,9rem);line-height:.95;letter-spacing:-.02em;margin-bottom:34px}
+.hero-foot{display:flex;gap:28px;justify-content:space-between;align-items:flex-end}
+.hero-foot p{line-height:2}
+.scroll{display:flex;align-items:flex-end;gap:14px}
+.scroll i{display:block;width:1px;height:60px;background:rgba(255,255,255,.7);position:relative;overflow:hidden}
+.scroll i::after{content:"";position:absolute;left:0;top:-60px;width:1px;height:60px;background:#fff;animation:drop 2.2s infinite}
+@keyframes drop{to{top:60px}}
+
+/* Statement */
+.statement{padding:150px 0 110px}
+.big{font-size:clamp(2.8rem,7.6vw,6.6rem);line-height:1.04;letter-spacing:-.02em}
+.big span{display:block}
+.big .l2{padding-left:10%}
+.big .l3{padding-left:3%;color:var(--red)}
+.big .l4{padding-left:20%}
+
+/* Pack */
+.pack-sec{background:var(--cream);padding:130px 0;overflow:hidden}
+.pack-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.stage{height:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;perspective:1400px;user-select:none;-webkit-user-select:none}
+.scene{width:100%;max-width:560px;height:660px;position:relative}
+#pouch3d{display:block;width:100%;height:100%;cursor:grab;touch-action:pan-y}
+#pouch3d:active{cursor:grabbing}
+.shadow{width:300px;height:40px;margin-top:34px;opacity:0;background:radial-gradient(ellipse at center,rgba(58,37,23,.35),rgba(58,37,23,0) 70%)}
+.turn{display:flex;gap:10px;margin-top:22px}
+.turn button{background:none;border:1px solid var(--ink);color:var(--ink);border-radius:999px;padding:10px 18px;cursor:pointer;font-family:Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:.66rem}
+.turn button:hover{background:var(--ink);color:#fff}
+.hint{color:var(--muted);margin-top:14px}
+.colours{display:flex;gap:14px;margin-top:16px}
+.colours button{display:flex;align-items:center;gap:8px;background:none;border:0;cursor:pointer;font-family:Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:.64rem;color:var(--muted);padding:4px}
+.colours button::before{content:"";width:22px;height:22px;border-radius:50%;background:var(--s);box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.colours button.on{color:var(--ink)}
+.colours button.on::before{box-shadow:0 0 0 2px #fff,0 0 0 3px var(--ink)}
+.lineup{padding:0 0 40px;background:var(--cream)}
+.lineup .shot{border-radius:22px;overflow:hidden;aspect-ratio:1920/1150}
+.lineup .shot img{width:100%;height:auto;display:block}
+.lineup p{color:var(--muted);margin-top:16px;text-align:center}
+.eyebrow{color:var(--muted);margin-bottom:18px}
+.pack-copy h2{font-size:clamp(2.4rem,4.6vw,3.8rem);line-height:1.05;margin-bottom:18px}
+.pack-copy .lead{font-size:1.15rem;color:var(--muted);margin-bottom:30px;max-width:480px}
+.specs{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #e2d6c2;margin-bottom:32px}
+.specs div{padding:16px 0;border-bottom:1px solid #e2d6c2}
+.specs div:nth-child(odd){padding-right:20px}
+.specs dt{color:#9a7b4f;margin-bottom:2px}
+.specs dd{font-family:"Young Serif",Georgia,serif;font-size:1.2rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;border-radius:999px;padding:14px 26px;font-family:Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:.7rem;border:1px solid var(--red)}
+.btn:hover{background:var(--deep);border-color:var(--deep)}
+.btn.ghost{background:none;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+
+/* Chapters */
+.chapters{padding:140px 0 60px}
+.section-title{font-size:clamp(2.2rem,4.6vw,3.8rem);line-height:1.1;letter-spacing:-.01em;max-width:860px}
+.section-title em{font-style:normal;color:var(--grey)}
+.ch{display:grid;grid-template-columns:1.15fr 1fr;gap:80px;align-items:center;padding:90px 0;border-bottom:1px solid var(--line)}
+.ch:last-child{border-bottom:0}
+.ch.flip .pic{order:2}
+.pic{border-radius:18px;overflow:hidden;aspect-ratio:4/3}
+.pic img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.ch:hover .pic img{transform:scale(1.05)}
+.num{color:var(--red);margin-bottom:16px}
+.ch h3{font-size:clamp(1.9rem,3.2vw,2.7rem);line-height:1.1;margin-bottom:18px}
+.ch p{color:var(--muted);font-size:1.1rem;max-width:460px}
+
+/* Wide */
+.wide{border-radius:22px;overflow:hidden;height:min(70vh,620px);position:relative}
+.wide img{width:100%;height:115%;object-fit:cover;will-change:transform}
+.wide .over{position:absolute;left:40px;bottom:36px;color:#fff;font-size:clamp(1.6rem,3.4vw,2.8rem);line-height:1.15;max-width:640px;text-shadow:0 2px 24px rgba(0,0,0,.4)}
+
+/* Reveal */
+.partner{padding:160px 0}
+.partner h2{font-size:clamp(2.4rem,5.6vw,4.8rem);line-height:1.12;letter-spacing:-.015em;max-width:980px}
+.partner h2 .w{color:#d9d2cf;transition:color .35s}
+.partner h2 .w.on{color:var(--ink)}
+.partner h2 .w.on.r{color:var(--red)}
+
+/* Contact & footer (same as home page) */
+.contact{background:var(--red);color:#fff;padding:130px 0;position:relative;overflow:hidden}
+.contact .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center;position:relative;z-index:1}
+.contact h2{font-size:clamp(3rem,8vw,6.8rem);line-height:1}
+.contact p{font-size:1.2rem;opacity:.92;margin-bottom:26px}
+.contact .pill-btn{display:inline-block;color:#fff;text-decoration:none}
+.contact .pill-btn:hover{background:#fff;color:var(--red)}
+.details{display:grid;grid-template-columns:80px 1fr;gap:10px 18px;margin:0 0 28px;font-size:1.08rem}
+.details dt{opacity:.75;padding-top:5px}
+.details a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.45)}
+.socials{display:flex;flex-wrap:wrap;gap:10px}
+.socials .pill-btn{padding:10px 18px}
+.contact::before{content:"";position:absolute;right:-6%;top:50%;width:460px;height:370px;transform:translateY(-50%);background:url("Everitt%20Geometric%20Emblem%20Logo.png") -480px -260px/1402px auto no-repeat;opacity:.08;mix-blend-mode:lighten}
+footer{background:var(--ink);color:#bdb4b1;padding:40px 0}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .brand{color:#fff}
+footer .social{color:#bdb4b1;text-decoration:none;margin-left:18px}
+footer .social:hover{color:#fff}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s ease,transform 1s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+ .wrap{padding:0 22px}
+ nav{gap:12px}
+ .links{display:block;visibility:hidden;opacity:0;position:absolute;top:100%;left:0;right:0;background:#fff;padding:6px 22px 18px;box-shadow:0 18px 30px rgba(22,18,18,.12);transition:opacity .25s,visibility .25s}
+ .links a{display:block;color:var(--ink);padding:17px 0;border-bottom:1px solid var(--line);font-size:.82rem}
+ .links a:last-child{border-bottom:0}
+ .menu-btn{display:block;position:relative;width:44px;height:44px;margin-right:-10px;background:none;border:0;color:#fff;cursor:pointer}
+ .menu-btn::before,.menu-btn::after{content:"";position:absolute;left:10px;right:10px;height:2px;background:currentColor;transition:transform .25s,top .25s}
+ .menu-btn::before{top:17px}
+ .menu-btn::after{top:25px}
+ header.scrolled .menu-btn,header.open .menu-btn,header.open .brand,header.open nav a{color:var(--ink)}
+ header.open{background:#fff}
+ header.open .links{visibility:visible;opacity:1}
+ header.open .menu-btn::before{top:21px;transform:rotate(45deg)}
+ header.open .menu-btn::after{top:21px;transform:rotate(-45deg)}
+ .pack-grid,.ch,.contact .wrap{grid-template-columns:1fr;gap:36px}
+ .ch.flip .pic{order:0}
+ .big .l2,.big .l3,.big .l4{padding-left:0}
+ .statement{padding:110px 0 70px}
+ .chapters,.partner{padding:100px 0 40px}
+ .ch{padding:60px 0}
+ .stage{height:auto;padding:10px 0}
+ .scene{height:500px}
+ .shadow{margin-top:0}
+ .wide .over{left:22px;bottom:22px}
+ .contact::before{display:none}
+}
+
+/* Coconut water */
+.hero.coco{height:auto;min-height:100vh;display:flex;align-items:center;background:#0d4f63}
+.coco .hero-bg{inset:-40px;background-image:url("coconut-glass.jpg");filter:blur(22px) saturate(1.05)}
+.hero.coco::after{background:linear-gradient(100deg,rgba(4,38,50,.82) 0%,rgba(4,38,50,.6) 50%,rgba(4,38,50,.3) 100%)}
+.coco-grid{position:relative;z-index:2;width:100%;display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:center;padding-top:120px;padding-bottom:70px}
+.coco h1{font-size:clamp(3.4rem,8vw,7rem);margin-bottom:24px}
+.coco .sub{font-size:1.25rem;max-width:430px;line-height:1.55;opacity:.95}
+.coco figure img{width:100%;height:auto;border-radius:18px;box-shadow:0 30px 70px rgba(0,20,28,.45)}
+.sea{background:#eef6f5}
+.labels{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:520px;margin:auto}
+.labels img{width:100%;height:auto;border-radius:4.4%/2%;box-shadow:0 18px 40px rgba(10,60,74,.2)}
+.sea .specs,.sea .specs div{border-color:#cfe0de}
+.sea .specs dt{color:#2d6f78}
+.essay{padding-top:140px;padding-bottom:140px;display:grid;grid-template-columns:1fr 1.15fr;gap:80px;align-items:start}
+.essay p{font-size:1.2rem;color:var(--muted);margin-bottom:22px}
+.essay p.first{font-size:1.45rem;line-height:1.5;color:var(--ink)}
+.facts{background:#0d4f63;color:#fff;padding:110px 0}
+.facts .eyebrow{color:#b9dcdc}
+.facts dl{display:grid;grid-template-columns:repeat(4,1fr);gap:36px;margin-top:50px}
+.facts dt{font-family:"Young Serif",Georgia,serif;font-size:clamp(2.4rem,4.6vw,3.7rem);line-height:1.1;margin-bottom:10px}
+.facts dd{color:#d5e9e8;line-height:1.5}
+.facts .note{margin-top:46px;color:#b9dcdc;font-size:.95rem;max-width:680px}
+.serve{padding:140px 0 0}
+.serve ul{list-style:none;margin-top:50px;display:grid;grid-template-columns:repeat(3,1fr);gap:50px}
+.serve li{border-top:1px solid var(--line);padding-top:24px;color:var(--muted);font-size:1.1rem}
+.serve h3{font-size:1.6rem;color:var(--ink);margin-bottom:10px}
+@media(max-width:900px){
+ .coco-grid,.essay{grid-template-columns:1fr;gap:36px}
+ .essay{padding-top:90px;padding-bottom:90px}
+ .facts{padding:80px 0}
+ .facts dl{grid-template-columns:1fr 1fr;gap:32px 22px}
+ .serve{padding-top:90px}
+ .serve ul{grid-template-columns:1fr;gap:34px}
+ .labels{gap:12px}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+ <div class="wrap">
+  <a class="brand" href="index.html"><i class="badge" role="img" aria-label="Everitt emblem"></i><span>Everitt</span></a>
+  <nav class="caps">
+   <div class="links" id="menu">
+    <a href="index.html#products">Products</a>
+    <a href="#pack">The label</a>
+    <a href="#story">The story</a>
+   </div>
+   <a class="pill-btn" href="#contact">Enquire</a>
+   <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"></button>
+  </nav>
+ </div>
+</header>
+
+<section class="hero coco">
+ <div class="hero-bg"></div>
+ <div class="wrap coco-grid">
+  <div>
+   <p class="caps" style="margin-bottom:18px">Everitt &middot; Beverages</p>
+   <h1 class="serif">Coco<br>Bay</h1>
+   <p class="sub">Tender coconut water from India. Nothing added, because nothing was missing.</p>
+  </div>
+  <figure><img src="coconut-glass.jpg" width="970" height="808" alt="A glass of iced coconut water beside a halved coconut on a wooden table, with a palm-lined beach behind"></figure>
+ </div>
+</section>
+
+<section class="statement">
+ <div class="wrap">
+  <h2 class="big serif reveal">
+   <span>The coconut</span>
+   <span class="l2">did the work.</span>
+   <span class="l3">We added</span>
+   <span class="l4">nothing.</span>
+  </h2>
+ </div>
+</section>
+
+<section id="pack" class="pack-sec sea">
+ <div class="wrap pack-grid">
+  <div class="labels reveal">
+   <img src="coconut-label-front.jpg" width="485" height="1092" alt="Coco Bay label, front: 100% natural tender coconut water, 200 ml">
+   <img src="coconut-label-back.jpg" width="974" height="2184" alt="Coco Bay label, back: nutrition facts, 43 calories per 200 ml serving, Everitt Trading LLP, produce of India">
+  </div>
+  <div class="pack-copy reveal">
+   <p class="caps eyebrow">The drink</p>
+   <h2 class="serif">Tender Coconut Water</h2>
+   <p class="lead">Light, faintly sweet and best served very cold. This is the clear water from inside a young coconut, in a 200 ml serving you can finish in one go.</p>
+   <dl class="specs">
+    <div><dt class="caps">Brand</dt><dd>Coco Bay</dd></div>
+    <div><dt class="caps">Contents</dt><dd>Tender coconut water</dd></div>
+    <div><dt class="caps">Added</dt><dd>Nothing</dd></div>
+    <div><dt class="caps">Size</dt><dd>200 ml (6.76 fl oz)</dd></div>
+    <div><dt class="caps">Serving</dt><dd>One per pack</dd></div>
+    <div><dt class="caps">Origin</dt><dd>Produce of India</dd></div>
+   </dl>
+   <div class="cta">
+    <a class="btn" href="mailto:sales@everitt.in?subject=Coco%20Bay%20coconut%20water%20enquiry">Enquire about orders</a>
+    <a class="btn ghost" href="#story">Read the story</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="story">
+ <div class="wrap essay">
+  <h2 class="section-title serif reveal">A drink that grows <em>ready to drink.</em></h2>
+  <div class="reveal">
+   <p class="first">On a hot day in Southern India, refreshment is a green coconut, a sharp knife and a minute&rsquo;s wait at the side of the road.</p>
+   <p>Inside is water the palm has spent months making. A young coconut fills with it first, and the thick white flesh comes later. Pick the coconut while it is still tender and the water is at its best: clear, gently sweet, with a soft, nutty finish.</p>
+   <p>It needs no help from us. The sweetness is the coconut&rsquo;s own, and so are the minerals. Coco Bay simply puts that water in a pack, so it can be enjoyed a long way from the nearest palm tree.</p>
+  </div>
+ </div>
+</section>
+
+<section class="facts">
+ <div class="wrap">
+  <p class="caps eyebrow">Typical values per 200 ml</p>
+  <h2 class="section-title serif">Goodness that was there from the start.</h2>
+  <dl>
+   <div><dt>600 mg</dt><dd>Potassium, which contributes to normal muscle function</dd></div>
+   <div><dt>43</dt><dd>Calories in the whole pack</dd></div>
+   <div><dt>0 g</dt><dd>Fat, and no cholesterol</dd></div>
+   <div><dt>13 g</dt><dd>Sugars, all from the coconut and none added</dd></div>
+  </dl>
+  <p class="note">These are typical values for tender coconut water. It is a natural product, so they vary from coconut to coconut. Enjoy it as part of a varied, balanced diet and a healthy lifestyle.</p>
+ </div>
+</section>
+
+<section class="serve">
+ <div class="wrap">
+  <p class="caps eyebrow">How to enjoy it</p>
+  <h2 class="section-title serif">Chill it well. <em>The rest is up to you.</em></h2>
+  <ul>
+   <li><h3 class="serif">Straight from the fridge</h3>The simplest way, and the one we would start with.</li>
+   <li><h3 class="serif">Over ice, with lime</h3>A squeeze of lime sharpens the sweetness on a warm afternoon.</li>
+   <li><h3 class="serif">In a smoothie</h3>Use it in place of juice with mango, pineapple or banana.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="partner">
+ <div class="wrap">
+  <p class="caps eyebrow">Coco Bay</p>
+  <h2 class="serif" id="words">Pure refreshment. One ingredient. Nothing added.</h2>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="wrap">
+  <h2 class="serif">Let&rsquo;s trade.</h2>
+  <div>
+   <p>Interested in Coco Bay tender coconut water for your market? Tell us what you need and we will get back to you.</p>
+   <dl class="details">
+    <dt class="caps">Email</dt><dd><a href="mailto:sales@everitt.in?subject=Coco%20Bay%20coconut%20water%20enquiry">sales@everitt.in</a></dd>
+    <dt class="caps">Phone</dt><dd><a href="tel:+919986734348">+91 99867 34348</a></dd>
+   </dl>
+   <div class="socials">
+    <a class="pill-btn caps" href="https://wa.me/919986734348" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="pill-btn caps" href="index.html#products">All products</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <a class="brand" href="index.html"><i class="badge" role="img" aria-label="Everitt emblem"></i><span>Everitt</span></a>
+  <p class="caps">&copy; 2026 Everitt Trading LLP<a class="social" href="https://www.facebook.com/everitttrading" target="_blank" rel="noopener">Facebook</a><a class="social" href="https://www.instagram.com/everitttrading" target="_blank" rel="noopener">Instagram</a></p>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var header=document.getElementById('top');
+ function onScroll(){header.classList.toggle('scrolled',window.scrollY>window.innerHeight*0.6);}
+ window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.12});
+ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+
+ // word reveal + parallax
+ var h=document.getElementById('words');
+ var red=['Nothing','added.'];
+ h.innerHTML=h.textContent.split(' ').map(function(w){return '<span class="w'+(red.indexOf(w)>-1?' r':'')+'">'+w+'</span>';}).join(' ');
+ var ws=h.querySelectorAll('.w');
+ function tick(){
+  var r=h.getBoundingClientRect(),vh=window.innerHeight;
+  var p=Math.min(1,Math.max(0,(vh*0.85-r.top)/(vh*0.5)));
+  var n=Math.round(p*ws.length);
+  ws.forEach(function(w,i){w.classList.toggle('on',i<n);});
+ }
+ window.addEventListener('scroll',function(){requestAnimationFrame(tick);},{passive:true});tick();
+})();
+</script>
+<script>
+(function(){
+ var header=document.getElementById('top'),btn=header.querySelector('.menu-btn');
+ function set(open){
+  header.classList.toggle('open',open);
+  btn.setAttribute('aria-expanded',open);
+  btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+ }
+ btn.addEventListener('click',function(){set(!header.classList.contains('open'));});
+ header.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
+ document.addEventListener('click',function(e){if(!header.contains(e.target))set(false);});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&header.classList.contains('open')){set(false);btn.focus();}});
+})();
+</script>
+</body>
+</html>
