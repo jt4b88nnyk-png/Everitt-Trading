@@ -1,6 +1,6 @@
 // Rotating 3D pouch shared by the product pages. Labels are the pack artwork in /labels.
 import * as THREE from 'three';
-const BG={green:'#12382a',black:'#171514',arabica:'#dcc4a0',robusta:'#47150f'};
+const BG={green:'#12382a',black:'#171514',arabica:'#dcc4a0',robusta:'#47150f',tea:'#14324b'};
 const load=src=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src;});
 async function face(key,side){
  const label=await load('labels/'+key+'-'+side+'.jpg');
