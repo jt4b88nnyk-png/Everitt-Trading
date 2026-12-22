@@ -13,7 +13,9 @@
  /* ask for exactly as many pixels as this screen shows, so the pictures stay sharp at full screen */
  var dpr=Math.min(window.devicePixelRatio||1,innerWidth<900?3:2),up=function(n,max){return Math.min(max,Math.ceil(n/160)*160);},
   size='?w='+up(hero.offsetWidth*dpr,3840)+'&h='+up(hero.offsetHeight*dpr,2400),at=-1,off=false,timer,
-  list=['1792165428206-a15067a8c8ed','1573408301185-9146fe634ad0','1728614669329-29e10a0698ea','1724597500306-a4cbb7d1324e'].map(function(id,i){
+  list=['','1573408301185-9146fe634ad0','1728614669329-29e10a0698ea','1724597500306-a4cbb7d1324e'].map(function(id,i){
+   /* roasted beans in a scoop: our own copy, cropped for wide and upright screens */
+   if(!i)return 'video/coffee-'+(innerWidth/innerHeight<=.8?'tall':'wide')+'.jpg';
    /* the ship, last, is lifted so that it sits above the headline */
    return 'https://images.unsplash.com/photo-'+id+size+(i===3?'&crop=focalpoint&fp-y=.62&q=50':'&q=60')+'&auto=format&fit=crop';}),els=[];
  /* each picture is fetched only when it is nearly its turn; -1 is the tea hills film underneath */
