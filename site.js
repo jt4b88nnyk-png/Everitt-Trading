@@ -3,7 +3,7 @@
  var header=document.getElementById('top'),hero=document.querySelector('.hero'),bar=document.querySelector('.bar'),form=document.getElementById('enquiry');
  function place(){
   var y=window.scrollY,h=hero?hero.offsetHeight:0,busy=false;
-  header.classList.toggle('scrolled',y>h-90);
+  header.classList.toggle('scrolled',y>(h?24:-1));
   if(form){var r=form.getBoundingClientRect();busy=r.top<window.innerHeight*0.8&&r.bottom>120;}
   if(bar)bar.classList.toggle('on',y>h*0.6&&!busy);
  }
