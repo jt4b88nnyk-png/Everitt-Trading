@@ -33,6 +33,8 @@
   pick(t);document.getElementById('products').scrollIntoView();return true;
  }
  if(!fromHash())pick(tabs[0]);
+ /* once the page has loaded, fetch the pictures of the other product lines, so they are ready when a tile is opened */
+ window.addEventListener('load',function(){setTimeout(function(){document.querySelectorAll('.panel[hidden] img').forEach(function(i){i.loading='eager';});},600);});
  window.addEventListener('hashchange',fromHash);
  document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(){if(a.getAttribute('href')===location.hash)setTimeout(fromHash,0);});});
 })();
