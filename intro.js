@@ -13,15 +13,14 @@
  /* ask for exactly as many pixels as this screen shows, so the pictures stay sharp at full screen */
  var dpr=Math.min(window.devicePixelRatio||1,innerWidth<900?3:2),up=function(n,max){return Math.min(max,Math.ceil(n/160)*160);},
   size='?w='+up(hero.offsetWidth*dpr,3840)+'&h='+up(hero.offsetHeight*dpr,2400),at=-1,off=false,timer,
-  list=['','','1728614669329-29e10a0698ea','1724597500306-a4cbb7d1324e'].map(function(id,i){
-   /* coffee and jewellery: our own copies, cropped for wide and upright screens */
-   if(i<2)return 'video/'+['coffee','jewellery'][i]+(innerWidth/innerHeight<=.8?'-tall':'-wide')+'.jpg';
-   /* the ship, last, is lifted so that it sits above the headline */
-   return 'https://images.unsplash.com/photo-'+id+size+(i===3?'&crop=focalpoint&fp-y=.62&q=50':'&q=60')+'&auto=format&fit=crop';}),els=[];
+  shape=innerWidth/innerHeight<=.8?'-tall':'-wide',
+  /* coffee, jewellery and the ship are our own copies, cropped for wide and upright screens (the ship is turned upright on phones) */
+  list=['coffee','jewellery','1728614669329-29e10a0698ea','ship'].map(function(id){
+   return /^\d/.test(id)?'https://images.unsplash.com/photo-'+id+size+'&q=60&auto=format&fit=crop':'video/'+id+shape+'.jpg';}),els=[];
  /* each picture is fetched only when it is nearly its turn; -1 is the tea hills film underneath */
  function get(i,done){
   if(els[i])return done&&done();
-  var im=new Image();im.onload=function(){var d=document.createElement('div');if(i===3)d.className='ship';d.style.backgroundImage='url("'+list[i]+'")';box.appendChild(d);els[i]=d;if(done)requestAnimationFrame(function(){requestAnimationFrame(done);});};im.src=list[i];
+  var im=new Image();im.onload=function(){var d=document.createElement('div');d.style.backgroundImage='url("'+list[i]+'")';box.appendChild(d);els[i]=d;if(done)requestAnimationFrame(function(){requestAnimationFrame(done);});};im.src=list[i];
  }
  /* the film runs for 11 seconds, so it stays longer than the pictures */
  function turn(ms){clearTimeout(timer);timer=setTimeout(show,ms||(at<0?9000:6000));}
