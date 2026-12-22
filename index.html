@@ -223,6 +223,34 @@ footer .brand{color:#fff}
 .form .done p{margin:0 0 14px}
 @media(max-width:900px){.enquire{padding:84px 0}.contact-grid{grid-template-columns:1fr;gap:52px}}
 @media(max-width:560px){.form{padding:26px 20px}.form .stack,.form .pick{grid-template-columns:1fr}.form .send{grid-template-columns:1fr}.info li{grid-template-columns:84px 1fr}}
+
+/* order steps, credentials, catalogue (2026-12-22) */
+.howto{padding:120px 0;background:var(--cream)}
+.howto h2,.creds h2{font-size:clamp(2.2rem,4.6vw,3.8rem);line-height:1.1;letter-spacing:-.01em;max-width:860px}
+.howto h2 em,.creds h2 em{font-style:normal;color:var(--grey)}
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:46px;margin:60px 0 0;padding:0}
+.steps li{counter-increment:s;border-top:2px solid var(--red);padding-top:22px}
+.steps li::before{content:counter(s);font-family:"Young Serif",Georgia,serif;font-size:2.4rem;line-height:1;color:var(--red)}
+.steps h3{font-size:1.5rem;line-height:1.2;margin:16px 0 8px}
+.steps p{color:var(--muted);font-size:1.08rem}
+.h-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:56px}
+.h-btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;border-radius:999px;padding:15px 28px;font-family:Inter,Arial,sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;border:1px solid var(--red);transition:background .3s,border-color .3s,color .3s}
+.h-btn:hover{background:var(--deep);border-color:var(--deep)}
+.h-btn.ghost{background:none;color:var(--ink);border-color:var(--ink)}
+.h-btn.ghost:hover{background:var(--ink);color:#fff}
+.h-btn small{font-size:.66rem;opacity:.75;letter-spacing:.08em;margin-left:6px}
+.creds{padding:110px 0;background:#fff}
+.creds dl{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:52px 0 0;border-top:1px solid var(--line)}
+.creds dl div{padding:24px 24px 24px 0;border-bottom:1px solid var(--line)}
+.creds dt{font-family:Inter,Arial,sans-serif;font-size:.78rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.creds dd{margin:0;font-size:1.15rem;line-height:1.45}
+.creds dd span{display:block;font-size:.92rem;color:var(--muted);margin-top:4px}
+.creds dd span a{color:var(--muted);text-underline-offset:3px;text-decoration-color:var(--grey)}
+.creds dd span a:hover{color:var(--red)}
+.creds .more{display:inline-block;margin-top:30px;color:var(--ink);text-underline-offset:4px;text-decoration-color:var(--grey)}
+.creds .more:hover{color:var(--red)}
+@media(max-width:900px){.howto,.creds{padding:84px 0}.steps{grid-template-columns:1fr;gap:34px}.creds dl{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.creds dl{grid-template-columns:1fr}.creds dl div{padding-right:0}}
 </style>
 <link rel="stylesheet" href="nav.css">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
@@ -390,6 +418,34 @@ footer .brand{color:#fff}
  <div class="wrap">
   <p class="caps eyebrow">Our approach</p>
   <h2 class="serif" id="words">We are your long-term trade partner.</h2>
+ </div>
+</section>
+
+<section id="how" class="howto">
+ <div class="wrap">
+  <h2 class="serif">How an order works, <em>step by step.</em></h2>
+  <ol class="steps">
+   <li class="reveal"><h3 class="serif">Tell us what you need</h3><p>The product, the quantity, where it is going and when you need it.</p></li>
+   <li class="reveal"><h3 class="serif">We send a quotation</h3><p>Price, packing, delivery and payment terms, set out in writing.</p></li>
+   <li class="reveal"><h3 class="serif">We agree, then begin</h3><p>Work starts once you have confirmed the details, so both sides know exactly what was ordered.</p></li>
+  </ol>
+  <div class="h-btns">
+   <a class="h-btn" href="#enquire">Send an enquiry</a>
+   <a class="h-btn ghost" href="everitt-catalogue.pdf" download>Download catalogue <small>PDF, 1.9 MB</small></a>
+  </div>
+ </div>
+</section>
+
+<section id="credentials" class="creds">
+ <div class="wrap">
+  <h2 class="serif">A registered company, <em>easy to check.</em></h2>
+  <dl>
+   <div><dt>Registered as</dt><dd>Everitt Trading LLP<span>Limited liability partnership, India</span></dd></div>
+   <div><dt>LLP identification number</dt><dd>ADC-0860<span><a href="https://www.mca.gov.in/" target="_blank" rel="noopener">Ministry of Corporate Affairs</a></span></dd></div>
+   <div><dt>Udyam (MSME)</dt><dd>UDYAM-KR-03-0761062<span>Micro enterprise</span></dd></div>
+   <div><dt>Incorporated</dt><dd>10 September 2026<span>Bengaluru, India</span></dd></div>
+  </dl>
+  <a class="more" href="company.html#facts">Full company details &rarr;</a>
  </div>
 </section>
 
