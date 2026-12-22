@@ -8,8 +8,8 @@
 .film.on{opacity:1}
 @media(max-width:900px){.scenes div.ship{top:-34%}}
 /* upright screens get a sharp photograph with a slow zoom: the film is too soft when it fills a phone */
-@media(max-aspect-ratio:4/5){.hero{overflow:hidden}.hero .hero-bg{background-image:url("https://images.unsplash.com/photo-1665849865048-d108f3fc49bd?w=1300&h=2560&q=55&auto=format&fit=crop");animation:drift 14s ease-out both}.film{display:none}}
-@media(max-aspect-ratio:4/5) and (min-width:600px){.hero .hero-bg{background-image:url("https://images.unsplash.com/photo-1665849865048-d108f3fc49bd?w=2050&h=2800&q=55&auto=format&fit=crop")}}
+@media(max-aspect-ratio:4/5){.hero{overflow:hidden}.hero .hero-bg{background-image:url("https://images.unsplash.com/photo-1785510156159-81d3c0cc228d?w=1300&h=2560&q=55&auto=format&fit=crop");animation:drift 14s ease-out both}.film{display:none}}
+@media(max-aspect-ratio:4/5) and (min-width:600px){.hero .hero-bg{background-image:url("https://images.unsplash.com/photo-1785510156159-81d3c0cc228d?w=2050&h=2800&q=55&auto=format&fit=crop")}}
 @media(prefers-reduced-motion:reduce){.hero .hero-bg{animation:none}}
 .scenes div.on{opacity:1;transform:scale(1)}
 .hero::after{z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.42) 0%,rgba(0,8,25,.05) 26%,rgba(0,8,25,.12) 48%,rgba(0,8,25,.34) 68%,rgba(0,8,25,.66) 100%)}
