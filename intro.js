@@ -16,23 +16,30 @@
   list=['1792165428206-a15067a8c8ed','1573408301185-9146fe634ad0','1728614669329-29e10a0698ea','1724597500306-a4cbb7d1324e'].map(function(id,i){
    /* the ship, last, is lifted so that it sits above the headline */
    return 'https://images.unsplash.com/photo-'+id+size+(i===3?'&crop=focalpoint&fp-y=.62&q=50':'&q=60')+'&auto=format&fit=crop';}),els=[];
- /* each picture is fetched only when it is nearly its turn; -1 is the tea hills picture underneath */
+ /* each picture is fetched only when it is nearly its turn; -1 is the tea hills film underneath */
  function get(i,done){
   if(els[i])return done&&done();
   var im=new Image();im.onload=function(){var d=document.createElement('div');if(i===3)d.className='ship';d.style.backgroundImage='url("'+list[i]+'")';box.appendChild(d);els[i]=d;if(done)requestAnimationFrame(function(){requestAnimationFrame(done);});};im.src=list[i];
  }
+ /* the film runs for 11 seconds, so it stays longer than the pictures */
+ function turn(ms){clearTimeout(timer);timer=setTimeout(show,ms||(at<0?9000:6000));}
  function show(){
-  if(off||document.hidden||hero.getBoundingClientRect().bottom<0)return;
+  if(off||document.hidden||hero.getBoundingClientRect().bottom<0)return turn(1000);
   var n=at+1;if(n>=list.length)n=-1;
-  function swap(){els.forEach(function(d,i){d.classList.toggle('on',i===n);});at=n;if(n+1<list.length)get(n+1);}
-  if(n<0)swap();else get(n,swap);
+  function swap(){els.forEach(function(d,i){d.classList.toggle('on',i===n);});at=n;if(n<0){if(film.src){film.currentTime=0;play();}}else setTimeout(function(){if(at>=0)film.pause();},1900);if(n+1<list.length)get(n+1);turn();}
+  if(n<0)swap();else{turn(8000);get(n,swap);}
  }
- /* the tea hills appear at once in a lighter copy; the sharp one replaces it when it has arrived */
- function sharpen(){
-  var bg=hero.querySelector('.hero-bg'),w=bg.offsetWidth*dpr,h=bg.offsetHeight*dpr,im=new Image();
-  im.onload=function(){(im.decode?im.decode():Promise.resolve()).catch(function(){}).then(function(){bg.style.backgroundImage='url("'+im.src+'")';});};
-  im.src='https://images.unsplash.com/photo-1650612157176-b9e3b50c24b6?w='+up(w,3840)+(w/h<6000/3812?'&h='+up(h,3812):'')+'&q=60&auto=format&fit=crop';
+ /* the tea hills film: its first frame is the still picture underneath, so it takes over unnoticed */
+ var film=hero.querySelector('.film'),slow=navigator.connection&&/2g|3g/.test(navigator.connection.effectiveType||'');
+ function play(){if(film.src&&!off){var p=film.play();if(p)p.catch(function(){});}}
+ function roll(){
+  if(slow)return;
+  var tall=innerWidth/innerHeight<=.8,sharp=film.canPlayType('video/mp4; codecs="hvc1.1.6.L150.B0"')&&(tall||innerWidth*dpr>2000),
+   small='video/tea-'+(tall?'tall':'wide')+'-small.mp4';
+  film.addEventListener('playing',function(){film.classList.add('on');});
+  film.addEventListener('error',function(){if(film.src.indexOf('-small')<0){film.src=small;play();}});
+  film.src=sharp?small.replace('-small',''):small;play();
  }
- pause.addEventListener('click',function(){off=!off;pause.classList.toggle('off',off);pause.setAttribute('aria-label',off?'Play the moving pictures':'Pause the moving pictures');});
- window.addEventListener('load',function(){pause.hidden=false;sharpen();get(0);timer=setInterval(show,6000);});
+ pause.addEventListener('click',function(){off=!off;if(off)film.pause();else if(at<0)play();pause.classList.toggle('off',off);pause.setAttribute('aria-label',off?'Play the moving pictures':'Pause the moving pictures');});
+ window.addEventListener('load',function(){pause.hidden=false;roll();get(0);turn();});
 })();
