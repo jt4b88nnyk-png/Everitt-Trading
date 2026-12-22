@@ -11,7 +11,7 @@
  var still=matchMedia('(prefers-reduced-motion:reduce)').matches,save=navigator.connection&&navigator.connection.saveData;
  if(still||save)return;
  /* ask for exactly as many pixels as this screen shows, so the pictures stay sharp at full screen */
- var dpr=Math.min(window.devicePixelRatio||1,innerWidth<900?2.5:2),up=function(n,max){return Math.min(max,Math.ceil(n/160)*160);},
+ var dpr=Math.min(window.devicePixelRatio||1,innerWidth<900?3:2),up=function(n,max){return Math.min(max,Math.ceil(n/160)*160);},
   size='?w='+up(hero.offsetWidth*dpr,3840)+'&h='+up(hero.offsetHeight*dpr,2400),at=-1,off=false,timer,
   list=['1792165428206-a15067a8c8ed','1573408301185-9146fe634ad0','1728614669329-29e10a0698ea','1724597500306-a4cbb7d1324e'].map(function(id,i){
    /* the ship, last, is lifted so that it sits above the headline */
@@ -33,9 +33,9 @@
  var film=hero.querySelector('.film'),slow=navigator.connection&&/2g|3g/.test(navigator.connection.effectiveType||'');
  function play(){if(film.src&&!off){var p=film.play();if(p)p.catch(function(){});}}
  function roll(){
-  if(slow)return;
-  var tall=innerWidth/innerHeight<=.8,sharp=film.canPlayType('video/mp4; codecs="hvc1.1.6.L150.B0"')&&(tall||innerWidth*dpr>2000),
-   small='video/tea-'+(tall?'tall':'wide')+'-small.mp4';
+  /* upright screens show a sharp photograph instead (intro.css) */
+  if(slow||innerWidth/innerHeight<=.8)return;
+  var sharp=film.canPlayType('video/mp4; codecs="hvc1.1.6.L150.B0"')&&innerWidth*dpr>2000,small='video/tea-wide-small.mp4';
   film.addEventListener('playing',function(){film.classList.add('on');});
   film.addEventListener('error',function(){if(film.src.indexOf('-small')<0){film.src=small;play();}});
   film.src=sharp?small.replace('-small',''):small;play();

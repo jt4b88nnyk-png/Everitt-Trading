@@ -54,7 +54,7 @@ nav a:hover{color:var(--red)!important}
 /* Hero */
 .hero{position:relative;height:100vh;min-height:560px;overflow:hidden;color:#fff}
 .hero-bg{position:absolute;inset:-6% 0 0 0;background:url("video/tea-wide.jpg") 50% 50%/cover}
-@keyframes drift{to{transform:scale(1)}}
+@keyframes drift{from{transform:scale(1.08)}to{transform:scale(1)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 30%,rgba(0,8,25,0) 42%,rgba(0,8,25,.78) 88%)}
 .hero-main{position:absolute;left:0;right:0;bottom:64px;z-index:2}
 .hero-main h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1.04;letter-spacing:-.015em}
@@ -334,7 +334,7 @@ e.style.setProperty('--bx',(innerWidth/2-r.left-r.width*k/2)+'px');e.style.setPr
 </script>
 
 <section class="hero">
- <div class="hero-bg" role="img" aria-label="Sunset over tea-covered hills in southern India"></div>
+ <div class="hero-bg" role="img" aria-label="Golden sun over tea-covered hills"></div>
  <video class="film" muted playsinline disablepictureinpicture preload="none" aria-hidden="true" tabindex="-1"></video>
  <div class="scenes" aria-hidden="true"></div>
  <div class="hero-main">
