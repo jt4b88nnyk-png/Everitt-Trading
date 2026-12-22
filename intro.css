@@ -3,6 +3,7 @@
 .scenes,.scenes div{position:absolute;inset:0}
 .scenes{overflow:hidden}
 .scenes div{opacity:0;background-size:cover;background-position:center;transform:scale(1.1);transition:opacity 1.8s ease,transform 9s linear}
+@media(max-width:900px){.scenes div.ship{top:-34%}.hero-bg{inset:0}}
 .scenes div.on{opacity:1;transform:scale(1)}
 .hero::after{z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.42) 0%,rgba(0,8,25,.05) 26%,rgba(0,8,25,.34) 48%,rgba(0,8,25,.62) 68%,rgba(0,8,25,.88) 100%)}
 .hero-main{text-shadow:0 2px 24px rgba(0,8,25,.5)}
