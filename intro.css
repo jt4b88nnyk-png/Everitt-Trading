@@ -1,0 +1,31 @@
+/* Home page opening: logo in the centre, then the headline comes into focus over slowly changing pictures */
+.hero{height:100vh;height:100svh;max-height:none;background:#04101c}
+.scenes,.scenes div{position:absolute;inset:0}
+.scenes{overflow:hidden}
+.scenes div{opacity:0;background-size:cover;background-position:center;transform:scale(1.1);transition:opacity 1.8s ease,transform 9s linear}
+.scenes div.on{opacity:1;transform:scale(1)}
+.hero::after{z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.42) 0%,rgba(0,8,25,.05) 26%,rgba(0,8,25,.34) 48%,rgba(0,8,25,.62) 68%,rgba(0,8,25,.88) 100%)}
+.hero-main{text-shadow:0 2px 24px rgba(0,8,25,.5)}
+.pause{position:absolute;z-index:3;right:29px;bottom:100px;width:44px;height:44px;border:1px solid rgba(255,255,255,.6);border-radius:50%;background:rgba(0,8,25,.3);cursor:pointer}
+.pause::before{content:"";position:absolute;left:15px;top:14px;width:12px;height:14px;border:solid #fff;border-width:0 4px}
+.pause.off::before{left:17px;border-width:7px 0 7px 12px;border-color:transparent transparent transparent #fff;width:0;height:0}
+.pause:hover{background:var(--red)}
+.pause:focus-visible,.skip:focus-visible{outline-color:#fff}
+.skip{display:none}
+
+.opening .skip{display:block;position:fixed;z-index:30;top:18px;right:max(28px,calc((100vw - 1240px)/2 + 28px));min-height:48px;padding:0 12px;background:none;border:0;color:#fff;font:500 .95rem Inter,Arial,sans-serif;cursor:pointer;text-shadow:0 1px 10px rgba(0,0,0,.6);animation:i-in .6s .5s both,i-out .4s 3.5s forwards}
+.opening header .brand{transform-origin:0 0;animation:i-logo 2.9s cubic-bezier(.7,0,.2,1) both}
+.opening header nav{animation:i-in .7s 3.9s both}
+.opening .hero::before{content:"";position:absolute;inset:0;z-index:1;background:#04101c;animation:i-veil 3.4s ease both}
+.opening .wd{display:inline-block;animation:i-word .95s cubic-bezier(.2,.6,.2,1) both}
+.opening .wd:nth-child(1){animation-delay:2.35s}.opening .wd:nth-child(2){animation-delay:2.6s}.opening .wd:nth-child(3){animation-delay:2.85s}
+.opening .hero-main p{animation:i-up .8s 3.4s both}
+.opening .hero-btns{animation:i-up .8s 3.7s both}
+.opening .wa,.opening .pause{visibility:hidden}
+@keyframes i-logo{0%{opacity:0;transform:translate(var(--bx,0),var(--by,0)) scale(var(--bk,1))}18%,58%{opacity:1;transform:translate(var(--bx,0),var(--by,0)) scale(var(--bk,1))}100%{opacity:1;transform:none}}
+@keyframes i-veil{0%{opacity:1}30%{opacity:.45}65%{opacity:.45}100%{opacity:0}}
+@keyframes i-word{from{opacity:0;filter:blur(14px);transform:translateX(12px)}to{opacity:1;filter:blur(0);transform:none}}
+@keyframes i-up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes i-in{from{opacity:0}to{opacity:1}}
+@media(max-width:900px){.pause{right:22px;bottom:auto;top:76px;width:40px;height:40px}.pause::before{left:13px;top:12px}.pause.off::before{left:15px}.opening .skip{right:10px;top:10px}}
+@keyframes i-out{to{opacity:0;visibility:hidden}}
